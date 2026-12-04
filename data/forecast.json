@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03",
-  "generated_at_utc": "2026-12-03T06:05:42.755837+00:00",
+  "generated_at": "2026-12-04",
+  "generated_at_utc": "2026-12-04T06:39:08.700059+00:00",
   "methodology": {
     "sources": [
       "Eigene Preishistorie je Einzelstrecke (tägliche Tracker-Daten, lineare Regression)",
@@ -11,34 +11,34 @@
     "model_version": "1.2"
   },
   "summary": {
-    "headline_de": "Rückflug HKT→HAM: 1.059 €",
-    "best_outbound": null,
-    "best_inbound": "HKT→HAM",
-    "expected_in_30_days": 1063.41,
-    "expected_change_30d_pct": 0.4,
-    "expected_at_departure": 1226.04,
-    "recommendation": "monitor",
-    "recommendation_de": "Preise beobachten; täglicher Tracker zeigt, ob sich Warten lohnt.",
+    "headline_de": "Hinflug CPH→BKK: 765 € · Rückflug HKT→FRA: 951 €",
+    "best_outbound": "CPH→BKK",
+    "best_inbound": "HKT→FRA",
+    "expected_in_30_days": 807.55,
+    "expected_change_30d_pct": 5.6,
+    "expected_at_departure": 902.43,
+    "recommendation": "buy_soon",
+    "recommendation_de": "Ihr befindet euch im typischen Sweet-Spot – gute Preise sind jetzt wahrscheinlich.",
     "confidence": "high",
-    "days_until_departure": 90
+    "days_until_departure": 61
   },
   "routes": [
     {
       "direction": "inbound",
       "direction_label": "Rückflug",
-      "origin": "HAM",
-      "origin_label": "Phuket (HKT) → Hamburg",
-      "route_label": "HKT→HAM",
+      "origin": "FRA",
+      "origin_label": "Phuket (HKT) → Frankfurt",
+      "route_label": "HKT→FRA",
       "from": "HKT",
-      "to": "HAM",
+      "to": "FRA",
       "cabin": "PREMIUM_ECONOMY",
-      "departure": "2027-03-03",
+      "departure": "2027-03-04",
       "days_until_departure": 90,
-      "current_price_eur": 1059.0,
+      "current_price_eur": 951.0,
       "trend": {
         "direction": "stable",
-        "weekly_change_pct": 0.22,
-        "data_points": 153
+        "weekly_change_pct": 0.56,
+        "data_points": 152
       },
       "booking_window": {
         "factor_now": 0.96,
@@ -47,116 +47,116 @@
       },
       "forecast": {
         "in_30_days": {
-          "expected": 1063.41,
-          "low": 988.97,
-          "high": 1201.65
+          "expected": 963.39,
+          "low": 895.95,
+          "high": 1088.63
         },
         "in_60_days": {
-          "expected": 1110.68,
-          "low": 1032.94,
-          "high": 1307.96
+          "expected": 1014.28,
+          "low": 943.28,
+          "high": 1194.43
         },
         "at_departure_if_wait": {
-          "expected": 1226.04,
-          "low": 1140.21,
-          "high": 1532.55
+          "expected": 1126.29,
+          "low": 1047.45,
+          "high": 1407.87
         },
-        "change_30d_pct": 0.4,
-        "change_to_departure_pct": 15.8
+        "change_30d_pct": 1.3,
+        "change_to_departure_pct": 18.4
       },
       "recommendation": "monitor",
       "recommendation_de": "Preise beobachten; täglicher Tracker zeigt, ob sich Warten lohnt.",
       "confidence": "high",
       "projection_curve": [
         {
-          "date": "2026-12-03",
-          "price_expected": 1059.0,
-          "price_low": 984.87,
-          "price_high": 1196.67,
+          "date": "2026-12-04",
+          "price_expected": 951.0,
+          "price_low": 884.43,
+          "price_high": 1074.63,
           "type": "actual"
         },
         {
-          "date": "2026-12-10",
-          "price_expected": 1058.78,
-          "price_low": 984.66,
-          "price_high": 1196.42,
+          "date": "2026-12-11",
+          "price_expected": 952.77,
+          "price_low": 886.07,
+          "price_high": 1076.63,
           "type": "forecast"
         },
         {
-          "date": "2026-12-17",
-          "price_expected": 1058.56,
-          "price_low": 984.46,
-          "price_high": 1196.17,
+          "date": "2026-12-18",
+          "price_expected": 954.54,
+          "price_low": 887.72,
+          "price_high": 1078.63,
           "type": "forecast"
         },
         {
-          "date": "2026-12-24",
-          "price_expected": 1058.87,
-          "price_low": 984.75,
-          "price_high": 1196.53,
+          "date": "2026-12-25",
+          "price_expected": 956.79,
+          "price_low": 889.81,
+          "price_high": 1081.17,
           "type": "forecast"
         },
         {
-          "date": "2026-12-31",
-          "price_expected": 1062.4,
-          "price_low": 988.03,
-          "price_high": 1200.51,
+          "date": "2027-01-01",
+          "price_expected": 961.92,
+          "price_low": 894.59,
+          "price_high": 1086.97,
           "type": "forecast"
         },
         {
-          "date": "2027-01-07",
-          "price_expected": 1066.88,
-          "price_low": 992.2,
-          "price_high": 1205.57,
+          "date": "2027-01-08",
+          "price_expected": 967.91,
+          "price_low": 900.16,
+          "price_high": 1093.74,
           "type": "forecast"
         },
         {
-          "date": "2027-01-14",
-          "price_expected": 1077.02,
-          "price_low": 1001.63,
-          "price_high": 1229.86,
+          "date": "2027-01-15",
+          "price_expected": 978.99,
+          "price_low": 910.46,
+          "price_high": 1117.91,
           "type": "forecast"
         },
         {
-          "date": "2027-01-21",
-          "price_expected": 1087.8,
-          "price_low": 1011.66,
-          "price_high": 1254.31,
+          "date": "2027-01-22",
+          "price_expected": 990.64,
+          "price_low": 921.29,
+          "price_high": 1142.27,
           "type": "forecast"
         },
         {
-          "date": "2027-01-28",
-          "price_expected": 1102.36,
-          "price_low": 1025.2,
-          "price_high": 1288.32,
+          "date": "2027-01-29",
+          "price_expected": 1005.68,
+          "price_low": 935.28,
+          "price_high": 1175.33,
           "type": "forecast"
         },
         {
-          "date": "2027-02-04",
-          "price_expected": 1117.55,
-          "price_low": 1039.33,
-          "price_high": 1324.37,
+          "date": "2027-02-05",
+          "price_expected": 1021.29,
+          "price_low": 949.8,
+          "price_high": 1210.29,
           "type": "forecast"
         },
         {
-          "date": "2027-02-11",
-          "price_expected": 1137.16,
-          "price_low": 1057.56,
-          "price_high": 1372.14,
+          "date": "2027-02-12",
+          "price_expected": 1040.86,
+          "price_low": 968.0,
+          "price_high": 1255.94,
           "type": "forecast"
         },
         {
-          "date": "2027-02-18",
-          "price_expected": 1161.8,
-          "price_low": 1080.48,
-          "price_high": 1433.86,
+          "date": "2027-02-19",
+          "price_expected": 1064.96,
+          "price_low": 990.41,
+          "price_high": 1314.34,
           "type": "forecast"
         },
         {
-          "date": "2027-02-25",
-          "price_expected": 1194.65,
-          "price_low": 1111.02,
-          "price_high": 1493.31,
+          "date": "2027-02-26",
+          "price_expected": 1096.42,
+          "price_low": 1019.67,
+          "price_high": 1370.52,
           "type": "forecast"
         }
       ]
@@ -164,18 +164,18 @@
     {
       "direction": "inbound",
       "direction_label": "Rückflug",
-      "origin": "FRA",
-      "origin_label": "Phuket (HKT) → Frankfurt",
-      "route_label": "HKT→FRA",
+      "origin": "CPH",
+      "origin_label": "Phuket (HKT) → Kopenhagen",
+      "route_label": "HKT→CPH",
       "from": "HKT",
-      "to": "FRA",
+      "to": "CPH",
       "cabin": "PREMIUM_ECONOMY",
       "departure": "2027-03-03",
-      "days_until_departure": 90,
-      "current_price_eur": 1426.0,
+      "days_until_departure": 89,
+      "current_price_eur": 963.0,
       "trend": {
         "direction": "stable",
-        "weekly_change_pct": 0.57,
+        "weekly_change_pct": 0.23,
         "data_points": 151
       },
       "booking_window": {
@@ -185,261 +185,814 @@
       },
       "forecast": {
         "in_30_days": {
-          "expected": 1438.05,
-          "low": 1337.38,
-          "high": 1624.99
+          "expected": 967.92,
+          "low": 900.17,
+          "high": 1093.75
         },
         "in_60_days": {
-          "expected": 1507.81,
-          "low": 1402.26,
-          "high": 1775.63
+          "expected": 1012.78,
+          "low": 941.89,
+          "high": 1195.22
         },
         "at_departure_if_wait": {
-          "expected": 1669.25,
-          "low": 1552.4,
-          "high": 2086.56
+          "expected": 1116.25,
+          "low": 1038.11,
+          "high": 1395.31
         },
-        "change_30d_pct": 0.8,
-        "change_to_departure_pct": 17.1
+        "change_30d_pct": 0.5,
+        "change_to_departure_pct": 15.9
       },
       "recommendation": "monitor",
       "recommendation_de": "Preise beobachten; täglicher Tracker zeigt, ob sich Warten lohnt.",
       "confidence": "high",
       "projection_curve": [
         {
-          "date": "2026-12-03",
-          "price_expected": 1426.0,
-          "price_low": 1326.18,
-          "price_high": 1611.38,
+          "date": "2026-12-04",
+          "price_expected": 963.0,
+          "price_low": 895.59,
+          "price_high": 1088.19,
           "type": "actual"
         },
         {
-          "date": "2026-12-10",
-          "price_expected": 1427.13,
-          "price_low": 1327.23,
-          "price_high": 1612.65,
+          "date": "2026-12-11",
+          "price_expected": 962.9,
+          "price_low": 895.49,
+          "price_high": 1088.07,
           "type": "forecast"
         },
         {
-          "date": "2026-12-17",
-          "price_expected": 1428.25,
-          "price_low": 1328.28,
-          "price_high": 1613.93,
+          "date": "2026-12-18",
+          "price_expected": 962.79,
+          "price_low": 895.4,
+          "price_high": 1087.96,
           "type": "forecast"
         },
         {
-          "date": "2026-12-24",
-          "price_expected": 1430.1,
-          "price_low": 1330.0,
-          "price_high": 1616.02,
+          "date": "2026-12-25",
+          "price_expected": 963.66,
+          "price_low": 896.21,
+          "price_high": 1088.94,
           "type": "forecast"
         },
         {
-          "date": "2026-12-31",
-          "price_expected": 1436.28,
-          "price_low": 1335.74,
-          "price_high": 1623.0,
+          "date": "2027-01-01",
+          "price_expected": 966.97,
+          "price_low": 899.29,
+          "price_high": 1092.68,
           "type": "forecast"
         },
         {
-          "date": "2027-01-07",
-          "price_expected": 1443.73,
-          "price_low": 1342.67,
-          "price_high": 1631.42,
+          "date": "2027-01-08",
+          "price_expected": 972.0,
+          "price_low": 903.96,
+          "price_high": 1098.36,
           "type": "forecast"
         },
         {
-          "date": "2027-01-14",
-          "price_expected": 1458.82,
-          "price_low": 1356.7,
-          "price_high": 1665.84,
+          "date": "2027-01-15",
+          "price_expected": 981.33,
+          "price_low": 912.64,
+          "price_high": 1122.31,
           "type": "forecast"
         },
         {
-          "date": "2027-01-21",
-          "price_expected": 1474.76,
-          "price_low": 1371.53,
-          "price_high": 1700.5,
+          "date": "2027-01-22",
+          "price_expected": 991.81,
+          "price_low": 922.39,
+          "price_high": 1146.11,
           "type": "forecast"
         },
         {
-          "date": "2027-01-28",
-          "price_expected": 1495.79,
-          "price_low": 1391.09,
-          "price_high": 1748.12,
+          "date": "2027-01-29",
+          "price_expected": 1005.16,
+          "price_low": 934.8,
+          "price_high": 1177.25,
           "type": "forecast"
         },
         {
-          "date": "2027-02-04",
-          "price_expected": 1517.67,
-          "price_low": 1411.44,
-          "price_high": 1798.53,
+          "date": "2027-02-05",
+          "price_expected": 1019.65,
+          "price_low": 948.28,
+          "price_high": 1211.68,
           "type": "forecast"
         },
         {
-          "date": "2027-02-11",
-          "price_expected": 1545.5,
-          "price_low": 1437.31,
-          "price_high": 1864.85,
+          "date": "2027-02-12",
+          "price_expected": 1038.16,
+          "price_low": 965.49,
+          "price_high": 1256.86,
           "type": "forecast"
         },
         {
-          "date": "2027-02-18",
-          "price_expected": 1580.11,
-          "price_low": 1469.5,
-          "price_high": 1950.12,
+          "date": "2027-02-19",
+          "price_expected": 1061.83,
+          "price_low": 987.5,
+          "price_high": 1316.34,
           "type": "forecast"
         },
         {
-          "date": "2027-02-25",
-          "price_expected": 1625.76,
-          "price_low": 1511.95,
-          "price_high": 2032.2,
+          "date": "2027-02-26",
+          "price_expected": 1092.38,
+          "price_low": 1015.91,
+          "price_high": 1365.47,
+          "type": "forecast"
+        }
+      ]
+    },
+    {
+      "direction": "inbound",
+      "direction_label": "Rückflug",
+      "origin": "HAM",
+      "origin_label": "Phuket (HKT) → Hamburg",
+      "route_label": "HKT→HAM",
+      "from": "HKT",
+      "to": "HAM",
+      "cabin": "PREMIUM_ECONOMY",
+      "departure": "2027-03-04",
+      "days_until_departure": 90,
+      "current_price_eur": 1057.0,
+      "trend": {
+        "direction": "stable",
+        "weekly_change_pct": 0.22,
+        "data_points": 154
+      },
+      "booking_window": {
+        "factor_now": 0.96,
+        "phase": "früh – Sweet Spot nähert sich",
+        "optimal_days_before": "56–90"
+      },
+      "forecast": {
+        "in_30_days": {
+          "expected": 1061.54,
+          "low": 987.23,
+          "high": 1199.54
+        },
+        "in_60_days": {
+          "expected": 1108.87,
+          "low": 1031.25,
+          "high": 1305.82
+        },
+        "at_departure_if_wait": {
+          "expected": 1224.14,
+          "low": 1138.45,
+          "high": 1530.18
+        },
+        "change_30d_pct": 0.4,
+        "change_to_departure_pct": 15.8
+      },
+      "recommendation": "monitor",
+      "recommendation_de": "Preise beobachten; täglicher Tracker zeigt, ob sich Warten lohnt.",
+      "confidence": "high",
+      "projection_curve": [
+        {
+          "date": "2026-12-04",
+          "price_expected": 1057.0,
+          "price_low": 983.01,
+          "price_high": 1194.41,
+          "type": "actual"
+        },
+        {
+          "date": "2026-12-11",
+          "price_expected": 1056.81,
+          "price_low": 982.83,
+          "price_high": 1194.2,
+          "type": "forecast"
+        },
+        {
+          "date": "2026-12-18",
+          "price_expected": 1056.62,
+          "price_low": 982.66,
+          "price_high": 1193.98,
+          "type": "forecast"
+        },
+        {
+          "date": "2026-12-25",
+          "price_expected": 1056.97,
+          "price_low": 982.98,
+          "price_high": 1194.38,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-01",
+          "price_expected": 1060.53,
+          "price_low": 986.29,
+          "price_high": 1198.39,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-08",
+          "price_expected": 1065.02,
+          "price_low": 990.47,
+          "price_high": 1203.48,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-15",
+          "price_expected": 1075.19,
+          "price_low": 999.92,
+          "price_high": 1227.76,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-22",
+          "price_expected": 1085.98,
+          "price_low": 1009.96,
+          "price_high": 1252.2,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-29",
+          "price_expected": 1100.54,
+          "price_low": 1023.5,
+          "price_high": 1286.19,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-05",
+          "price_expected": 1115.74,
+          "price_low": 1037.64,
+          "price_high": 1322.22,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-12",
+          "price_expected": 1135.34,
+          "price_low": 1055.86,
+          "price_high": 1369.94,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-19",
+          "price_expected": 1159.97,
+          "price_low": 1078.77,
+          "price_high": 1431.6,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-26",
+          "price_expected": 1192.78,
+          "price_low": 1109.29,
+          "price_high": 1490.98,
+          "type": "forecast"
+        }
+      ]
+    },
+    {
+      "direction": "outbound",
+      "direction_label": "Hinflug",
+      "origin": "CPH",
+      "origin_label": "Kopenhagen → Bangkok (BKK)",
+      "route_label": "CPH→BKK",
+      "from": "CPH",
+      "to": "BKK",
+      "cabin": "PREMIUM_ECONOMY",
+      "departure": "2027-02-03",
+      "days_until_departure": 61,
+      "current_price_eur": 765.0,
+      "trend": {
+        "direction": "stable",
+        "weekly_change_pct": 0.74,
+        "data_points": 150
+      },
+      "booking_window": {
+        "factor_now": 0.956,
+        "phase": "Sweet Spot (typisch günstigste Phase)",
+        "optimal_days_before": "56–90"
+      },
+      "forecast": {
+        "in_30_days": {
+          "expected": 807.55,
+          "low": 751.02,
+          "high": 950.83
+        },
+        "in_60_days": {
+          "expected": 898.32,
+          "low": 835.44,
+          "high": 1122.9
+        },
+        "at_departure_if_wait": {
+          "expected": 902.43,
+          "low": 839.26,
+          "high": 1128.04
+        },
+        "change_30d_pct": 5.6,
+        "change_to_departure_pct": 18.0
+      },
+      "recommendation": "buy_soon",
+      "recommendation_de": "Ihr befindet euch im typischen Sweet-Spot – gute Preise sind jetzt wahrscheinlich.",
+      "confidence": "high",
+      "projection_curve": [
+        {
+          "date": "2026-12-04",
+          "price_expected": 765.0,
+          "price_low": 711.45,
+          "price_high": 864.45,
+          "type": "actual"
+        },
+        {
+          "date": "2026-12-11",
+          "price_expected": 771.13,
+          "price_low": 717.15,
+          "price_high": 871.37,
+          "type": "forecast"
+        },
+        {
+          "date": "2026-12-18",
+          "price_expected": 780.68,
+          "price_low": 726.03,
+          "price_high": 894.12,
+          "type": "forecast"
+        },
+        {
+          "date": "2026-12-25",
+          "price_expected": 791.15,
+          "price_low": 735.77,
+          "price_high": 915.57,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-01",
+          "price_expected": 803.91,
+          "price_low": 747.63,
+          "price_high": 942.94,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-08",
+          "price_expected": 817.58,
+          "price_low": 760.34,
+          "price_high": 973.01,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-15",
+          "price_expected": 834.44,
+          "price_low": 776.03,
+          "price_high": 1011.78,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-22",
+          "price_expected": 855.42,
+          "price_low": 795.55,
+          "price_high": 1062.14,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-29",
+          "price_expected": 881.89,
+          "price_low": 820.16,
+          "price_high": 1102.36,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-05",
+          "price_expected": 903.33,
+          "price_low": 840.1,
+          "price_high": 1129.16,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-12",
+          "price_expected": 906.49,
+          "price_low": 843.03,
+          "price_high": 1133.11,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-19",
+          "price_expected": 909.64,
+          "price_low": 845.97,
+          "price_high": 1137.05,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-26",
+          "price_expected": 912.8,
+          "price_low": 848.9,
+          "price_high": 1141.0,
+          "type": "forecast"
+        }
+      ]
+    },
+    {
+      "direction": "outbound",
+      "direction_label": "Hinflug",
+      "origin": "HAM",
+      "origin_label": "Hamburg → Bangkok (BKK)",
+      "route_label": "HAM→BKK",
+      "from": "HAM",
+      "to": "BKK",
+      "cabin": "PREMIUM_ECONOMY",
+      "departure": "2027-02-03",
+      "days_until_departure": 61,
+      "current_price_eur": 908.0,
+      "trend": {
+        "direction": "stable",
+        "weekly_change_pct": -0.17,
+        "data_points": 153
+      },
+      "booking_window": {
+        "factor_now": 0.956,
+        "phase": "Sweet Spot (typisch günstigste Phase)",
+        "optimal_days_before": "56–90"
+      },
+      "forecast": {
+        "in_30_days": {
+          "expected": 937.85,
+          "low": 872.2,
+          "high": 1104.25
+        },
+        "in_60_days": {
+          "expected": 1024.94,
+          "low": 953.2,
+          "high": 1281.18
+        },
+        "at_departure_if_wait": {
+          "expected": 1029.13,
+          "low": 957.09,
+          "high": 1286.41
+        },
+        "change_30d_pct": 3.3,
+        "change_to_departure_pct": 13.3
+      },
+      "recommendation": "buy_soon",
+      "recommendation_de": "Ihr befindet euch im typischen Sweet-Spot – gute Preise sind jetzt wahrscheinlich.",
+      "confidence": "high",
+      "projection_curve": [
+        {
+          "date": "2026-12-04",
+          "price_expected": 908.0,
+          "price_low": 844.44,
+          "price_high": 1026.04,
+          "type": "actual"
+        },
+        {
+          "date": "2026-12-11",
+          "price_expected": 910.45,
+          "price_low": 846.72,
+          "price_high": 1028.81,
+          "type": "forecast"
+        },
+        {
+          "date": "2026-12-18",
+          "price_expected": 916.98,
+          "price_low": 852.79,
+          "price_high": 1050.22,
+          "type": "forecast"
+        },
+        {
+          "date": "2026-12-25",
+          "price_expected": 924.58,
+          "price_low": 859.86,
+          "price_high": 1069.98,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-01",
+          "price_expected": 934.91,
+          "price_low": 869.46,
+          "price_high": 1096.59,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-08",
+          "price_expected": 946.31,
+          "price_low": 880.07,
+          "price_high": 1126.22,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-15",
+          "price_expected": 961.51,
+          "price_low": 894.21,
+          "price_high": 1165.86,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-22",
+          "price_expected": 981.6,
+          "price_low": 912.89,
+          "price_high": 1218.8,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-29",
+          "price_expected": 1008.19,
+          "price_low": 937.62,
+          "price_high": 1260.24,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-05",
+          "price_expected": 1028.82,
+          "price_low": 956.8,
+          "price_high": 1286.03,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-12",
+          "price_expected": 1027.75,
+          "price_low": 955.81,
+          "price_high": 1284.69,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-19",
+          "price_expected": 1026.68,
+          "price_low": 954.81,
+          "price_high": 1283.35,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-26",
+          "price_expected": 1025.61,
+          "price_low": 953.81,
+          "price_high": 1282.01,
           "type": "forecast"
         }
       ]
     }
   ],
-  "outbound_routes": [],
-  "inbound_routes": [
+  "outbound_routes": [
     {
-      "direction": "inbound",
-      "direction_label": "Rückflug",
-      "origin": "HAM",
-      "origin_label": "Phuket (HKT) → Hamburg",
-      "route_label": "HKT→HAM",
-      "from": "HKT",
-      "to": "HAM",
+      "direction": "outbound",
+      "direction_label": "Hinflug",
+      "origin": "CPH",
+      "origin_label": "Kopenhagen → Bangkok (BKK)",
+      "route_label": "CPH→BKK",
+      "from": "CPH",
+      "to": "BKK",
       "cabin": "PREMIUM_ECONOMY",
-      "departure": "2027-03-03",
-      "days_until_departure": 90,
-      "current_price_eur": 1059.0,
+      "departure": "2027-02-03",
+      "days_until_departure": 61,
+      "current_price_eur": 765.0,
       "trend": {
         "direction": "stable",
-        "weekly_change_pct": 0.22,
-        "data_points": 153
+        "weekly_change_pct": 0.74,
+        "data_points": 150
       },
       "booking_window": {
-        "factor_now": 0.96,
-        "phase": "früh – Sweet Spot nähert sich",
+        "factor_now": 0.956,
+        "phase": "Sweet Spot (typisch günstigste Phase)",
         "optimal_days_before": "56–90"
       },
       "forecast": {
         "in_30_days": {
-          "expected": 1063.41,
-          "low": 988.97,
-          "high": 1201.65
+          "expected": 807.55,
+          "low": 751.02,
+          "high": 950.83
         },
         "in_60_days": {
-          "expected": 1110.68,
-          "low": 1032.94,
-          "high": 1307.96
+          "expected": 898.32,
+          "low": 835.44,
+          "high": 1122.9
         },
         "at_departure_if_wait": {
-          "expected": 1226.04,
-          "low": 1140.21,
-          "high": 1532.55
+          "expected": 902.43,
+          "low": 839.26,
+          "high": 1128.04
         },
-        "change_30d_pct": 0.4,
-        "change_to_departure_pct": 15.8
+        "change_30d_pct": 5.6,
+        "change_to_departure_pct": 18.0
       },
-      "recommendation": "monitor",
-      "recommendation_de": "Preise beobachten; täglicher Tracker zeigt, ob sich Warten lohnt.",
+      "recommendation": "buy_soon",
+      "recommendation_de": "Ihr befindet euch im typischen Sweet-Spot – gute Preise sind jetzt wahrscheinlich.",
       "confidence": "high",
       "projection_curve": [
         {
-          "date": "2026-12-03",
-          "price_expected": 1059.0,
-          "price_low": 984.87,
-          "price_high": 1196.67,
+          "date": "2026-12-04",
+          "price_expected": 765.0,
+          "price_low": 711.45,
+          "price_high": 864.45,
           "type": "actual"
         },
         {
-          "date": "2026-12-10",
-          "price_expected": 1058.78,
-          "price_low": 984.66,
-          "price_high": 1196.42,
+          "date": "2026-12-11",
+          "price_expected": 771.13,
+          "price_low": 717.15,
+          "price_high": 871.37,
           "type": "forecast"
         },
         {
-          "date": "2026-12-17",
-          "price_expected": 1058.56,
-          "price_low": 984.46,
-          "price_high": 1196.17,
+          "date": "2026-12-18",
+          "price_expected": 780.68,
+          "price_low": 726.03,
+          "price_high": 894.12,
           "type": "forecast"
         },
         {
-          "date": "2026-12-24",
-          "price_expected": 1058.87,
-          "price_low": 984.75,
-          "price_high": 1196.53,
+          "date": "2026-12-25",
+          "price_expected": 791.15,
+          "price_low": 735.77,
+          "price_high": 915.57,
           "type": "forecast"
         },
         {
-          "date": "2026-12-31",
-          "price_expected": 1062.4,
-          "price_low": 988.03,
-          "price_high": 1200.51,
+          "date": "2027-01-01",
+          "price_expected": 803.91,
+          "price_low": 747.63,
+          "price_high": 942.94,
           "type": "forecast"
         },
         {
-          "date": "2027-01-07",
-          "price_expected": 1066.88,
-          "price_low": 992.2,
-          "price_high": 1205.57,
+          "date": "2027-01-08",
+          "price_expected": 817.58,
+          "price_low": 760.34,
+          "price_high": 973.01,
           "type": "forecast"
         },
         {
-          "date": "2027-01-14",
-          "price_expected": 1077.02,
-          "price_low": 1001.63,
-          "price_high": 1229.86,
+          "date": "2027-01-15",
+          "price_expected": 834.44,
+          "price_low": 776.03,
+          "price_high": 1011.78,
           "type": "forecast"
         },
         {
-          "date": "2027-01-21",
-          "price_expected": 1087.8,
-          "price_low": 1011.66,
-          "price_high": 1254.31,
+          "date": "2027-01-22",
+          "price_expected": 855.42,
+          "price_low": 795.55,
+          "price_high": 1062.14,
           "type": "forecast"
         },
         {
-          "date": "2027-01-28",
-          "price_expected": 1102.36,
-          "price_low": 1025.2,
-          "price_high": 1288.32,
+          "date": "2027-01-29",
+          "price_expected": 881.89,
+          "price_low": 820.16,
+          "price_high": 1102.36,
           "type": "forecast"
         },
         {
-          "date": "2027-02-04",
-          "price_expected": 1117.55,
-          "price_low": 1039.33,
-          "price_high": 1324.37,
+          "date": "2027-02-05",
+          "price_expected": 903.33,
+          "price_low": 840.1,
+          "price_high": 1129.16,
           "type": "forecast"
         },
         {
-          "date": "2027-02-11",
-          "price_expected": 1137.16,
-          "price_low": 1057.56,
-          "price_high": 1372.14,
+          "date": "2027-02-12",
+          "price_expected": 906.49,
+          "price_low": 843.03,
+          "price_high": 1133.11,
           "type": "forecast"
         },
         {
-          "date": "2027-02-18",
-          "price_expected": 1161.8,
-          "price_low": 1080.48,
-          "price_high": 1433.86,
+          "date": "2027-02-19",
+          "price_expected": 909.64,
+          "price_low": 845.97,
+          "price_high": 1137.05,
           "type": "forecast"
         },
         {
-          "date": "2027-02-25",
-          "price_expected": 1194.65,
-          "price_low": 1111.02,
-          "price_high": 1493.31,
+          "date": "2027-02-26",
+          "price_expected": 912.8,
+          "price_low": 848.9,
+          "price_high": 1141.0,
           "type": "forecast"
         }
       ]
     },
+    {
+      "direction": "outbound",
+      "direction_label": "Hinflug",
+      "origin": "HAM",
+      "origin_label": "Hamburg → Bangkok (BKK)",
+      "route_label": "HAM→BKK",
+      "from": "HAM",
+      "to": "BKK",
+      "cabin": "PREMIUM_ECONOMY",
+      "departure": "2027-02-03",
+      "days_until_departure": 61,
+      "current_price_eur": 908.0,
+      "trend": {
+        "direction": "stable",
+        "weekly_change_pct": -0.17,
+        "data_points": 153
+      },
+      "booking_window": {
+        "factor_now": 0.956,
+        "phase": "Sweet Spot (typisch günstigste Phase)",
+        "optimal_days_before": "56–90"
+      },
+      "forecast": {
+        "in_30_days": {
+          "expected": 937.85,
+          "low": 872.2,
+          "high": 1104.25
+        },
+        "in_60_days": {
+          "expected": 1024.94,
+          "low": 953.2,
+          "high": 1281.18
+        },
+        "at_departure_if_wait": {
+          "expected": 1029.13,
+          "low": 957.09,
+          "high": 1286.41
+        },
+        "change_30d_pct": 3.3,
+        "change_to_departure_pct": 13.3
+      },
+      "recommendation": "buy_soon",
+      "recommendation_de": "Ihr befindet euch im typischen Sweet-Spot – gute Preise sind jetzt wahrscheinlich.",
+      "confidence": "high",
+      "projection_curve": [
+        {
+          "date": "2026-12-04",
+          "price_expected": 908.0,
+          "price_low": 844.44,
+          "price_high": 1026.04,
+          "type": "actual"
+        },
+        {
+          "date": "2026-12-11",
+          "price_expected": 910.45,
+          "price_low": 846.72,
+          "price_high": 1028.81,
+          "type": "forecast"
+        },
+        {
+          "date": "2026-12-18",
+          "price_expected": 916.98,
+          "price_low": 852.79,
+          "price_high": 1050.22,
+          "type": "forecast"
+        },
+        {
+          "date": "2026-12-25",
+          "price_expected": 924.58,
+          "price_low": 859.86,
+          "price_high": 1069.98,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-01",
+          "price_expected": 934.91,
+          "price_low": 869.46,
+          "price_high": 1096.59,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-08",
+          "price_expected": 946.31,
+          "price_low": 880.07,
+          "price_high": 1126.22,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-15",
+          "price_expected": 961.51,
+          "price_low": 894.21,
+          "price_high": 1165.86,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-22",
+          "price_expected": 981.6,
+          "price_low": 912.89,
+          "price_high": 1218.8,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-29",
+          "price_expected": 1008.19,
+          "price_low": 937.62,
+          "price_high": 1260.24,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-05",
+          "price_expected": 1028.82,
+          "price_low": 956.8,
+          "price_high": 1286.03,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-12",
+          "price_expected": 1027.75,
+          "price_low": 955.81,
+          "price_high": 1284.69,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-19",
+          "price_expected": 1026.68,
+          "price_low": 954.81,
+          "price_high": 1283.35,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-26",
+          "price_expected": 1025.61,
+          "price_low": 953.81,
+          "price_high": 1282.01,
+          "type": "forecast"
+        }
+      ]
+    }
+  ],
+  "inbound_routes": [
     {
       "direction": "inbound",
       "direction_label": "Rückflug",
@@ -449,12 +1002,150 @@
       "from": "HKT",
       "to": "FRA",
       "cabin": "PREMIUM_ECONOMY",
-      "departure": "2027-03-03",
+      "departure": "2027-03-04",
       "days_until_departure": 90,
-      "current_price_eur": 1426.0,
+      "current_price_eur": 951.0,
       "trend": {
         "direction": "stable",
-        "weekly_change_pct": 0.57,
+        "weekly_change_pct": 0.56,
+        "data_points": 152
+      },
+      "booking_window": {
+        "factor_now": 0.96,
+        "phase": "früh – Sweet Spot nähert sich",
+        "optimal_days_before": "56–90"
+      },
+      "forecast": {
+        "in_30_days": {
+          "expected": 963.39,
+          "low": 895.95,
+          "high": 1088.63
+        },
+        "in_60_days": {
+          "expected": 1014.28,
+          "low": 943.28,
+          "high": 1194.43
+        },
+        "at_departure_if_wait": {
+          "expected": 1126.29,
+          "low": 1047.45,
+          "high": 1407.87
+        },
+        "change_30d_pct": 1.3,
+        "change_to_departure_pct": 18.4
+      },
+      "recommendation": "monitor",
+      "recommendation_de": "Preise beobachten; täglicher Tracker zeigt, ob sich Warten lohnt.",
+      "confidence": "high",
+      "projection_curve": [
+        {
+          "date": "2026-12-04",
+          "price_expected": 951.0,
+          "price_low": 884.43,
+          "price_high": 1074.63,
+          "type": "actual"
+        },
+        {
+          "date": "2026-12-11",
+          "price_expected": 952.77,
+          "price_low": 886.07,
+          "price_high": 1076.63,
+          "type": "forecast"
+        },
+        {
+          "date": "2026-12-18",
+          "price_expected": 954.54,
+          "price_low": 887.72,
+          "price_high": 1078.63,
+          "type": "forecast"
+        },
+        {
+          "date": "2026-12-25",
+          "price_expected": 956.79,
+          "price_low": 889.81,
+          "price_high": 1081.17,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-01",
+          "price_expected": 961.92,
+          "price_low": 894.59,
+          "price_high": 1086.97,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-08",
+          "price_expected": 967.91,
+          "price_low": 900.16,
+          "price_high": 1093.74,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-15",
+          "price_expected": 978.99,
+          "price_low": 910.46,
+          "price_high": 1117.91,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-22",
+          "price_expected": 990.64,
+          "price_low": 921.29,
+          "price_high": 1142.27,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-29",
+          "price_expected": 1005.68,
+          "price_low": 935.28,
+          "price_high": 1175.33,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-05",
+          "price_expected": 1021.29,
+          "price_low": 949.8,
+          "price_high": 1210.29,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-12",
+          "price_expected": 1040.86,
+          "price_low": 968.0,
+          "price_high": 1255.94,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-19",
+          "price_expected": 1064.96,
+          "price_low": 990.41,
+          "price_high": 1314.34,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-26",
+          "price_expected": 1096.42,
+          "price_low": 1019.67,
+          "price_high": 1370.52,
+          "type": "forecast"
+        }
+      ]
+    },
+    {
+      "direction": "inbound",
+      "direction_label": "Rückflug",
+      "origin": "CPH",
+      "origin_label": "Phuket (HKT) → Kopenhagen",
+      "route_label": "HKT→CPH",
+      "from": "HKT",
+      "to": "CPH",
+      "cabin": "PREMIUM_ECONOMY",
+      "departure": "2027-03-03",
+      "days_until_departure": 89,
+      "current_price_eur": 963.0,
+      "trend": {
+        "direction": "stable",
+        "weekly_change_pct": 0.23,
         "data_points": 151
       },
       "booking_window": {
@@ -464,116 +1155,254 @@
       },
       "forecast": {
         "in_30_days": {
-          "expected": 1438.05,
-          "low": 1337.38,
-          "high": 1624.99
+          "expected": 967.92,
+          "low": 900.17,
+          "high": 1093.75
         },
         "in_60_days": {
-          "expected": 1507.81,
-          "low": 1402.26,
-          "high": 1775.63
+          "expected": 1012.78,
+          "low": 941.89,
+          "high": 1195.22
         },
         "at_departure_if_wait": {
-          "expected": 1669.25,
-          "low": 1552.4,
-          "high": 2086.56
+          "expected": 1116.25,
+          "low": 1038.11,
+          "high": 1395.31
         },
-        "change_30d_pct": 0.8,
-        "change_to_departure_pct": 17.1
+        "change_30d_pct": 0.5,
+        "change_to_departure_pct": 15.9
       },
       "recommendation": "monitor",
       "recommendation_de": "Preise beobachten; täglicher Tracker zeigt, ob sich Warten lohnt.",
       "confidence": "high",
       "projection_curve": [
         {
-          "date": "2026-12-03",
-          "price_expected": 1426.0,
-          "price_low": 1326.18,
-          "price_high": 1611.38,
+          "date": "2026-12-04",
+          "price_expected": 963.0,
+          "price_low": 895.59,
+          "price_high": 1088.19,
           "type": "actual"
         },
         {
-          "date": "2026-12-10",
-          "price_expected": 1427.13,
-          "price_low": 1327.23,
-          "price_high": 1612.65,
+          "date": "2026-12-11",
+          "price_expected": 962.9,
+          "price_low": 895.49,
+          "price_high": 1088.07,
           "type": "forecast"
         },
         {
-          "date": "2026-12-17",
-          "price_expected": 1428.25,
-          "price_low": 1328.28,
-          "price_high": 1613.93,
+          "date": "2026-12-18",
+          "price_expected": 962.79,
+          "price_low": 895.4,
+          "price_high": 1087.96,
           "type": "forecast"
         },
         {
-          "date": "2026-12-24",
-          "price_expected": 1430.1,
-          "price_low": 1330.0,
-          "price_high": 1616.02,
+          "date": "2026-12-25",
+          "price_expected": 963.66,
+          "price_low": 896.21,
+          "price_high": 1088.94,
           "type": "forecast"
         },
         {
-          "date": "2026-12-31",
-          "price_expected": 1436.28,
-          "price_low": 1335.74,
-          "price_high": 1623.0,
+          "date": "2027-01-01",
+          "price_expected": 966.97,
+          "price_low": 899.29,
+          "price_high": 1092.68,
           "type": "forecast"
         },
         {
-          "date": "2027-01-07",
-          "price_expected": 1443.73,
-          "price_low": 1342.67,
-          "price_high": 1631.42,
+          "date": "2027-01-08",
+          "price_expected": 972.0,
+          "price_low": 903.96,
+          "price_high": 1098.36,
           "type": "forecast"
         },
         {
-          "date": "2027-01-14",
-          "price_expected": 1458.82,
-          "price_low": 1356.7,
-          "price_high": 1665.84,
+          "date": "2027-01-15",
+          "price_expected": 981.33,
+          "price_low": 912.64,
+          "price_high": 1122.31,
           "type": "forecast"
         },
         {
-          "date": "2027-01-21",
-          "price_expected": 1474.76,
-          "price_low": 1371.53,
-          "price_high": 1700.5,
+          "date": "2027-01-22",
+          "price_expected": 991.81,
+          "price_low": 922.39,
+          "price_high": 1146.11,
           "type": "forecast"
         },
         {
-          "date": "2027-01-28",
-          "price_expected": 1495.79,
-          "price_low": 1391.09,
-          "price_high": 1748.12,
+          "date": "2027-01-29",
+          "price_expected": 1005.16,
+          "price_low": 934.8,
+          "price_high": 1177.25,
           "type": "forecast"
         },
         {
-          "date": "2027-02-04",
-          "price_expected": 1517.67,
-          "price_low": 1411.44,
-          "price_high": 1798.53,
+          "date": "2027-02-05",
+          "price_expected": 1019.65,
+          "price_low": 948.28,
+          "price_high": 1211.68,
           "type": "forecast"
         },
         {
-          "date": "2027-02-11",
-          "price_expected": 1545.5,
-          "price_low": 1437.31,
-          "price_high": 1864.85,
+          "date": "2027-02-12",
+          "price_expected": 1038.16,
+          "price_low": 965.49,
+          "price_high": 1256.86,
           "type": "forecast"
         },
         {
-          "date": "2027-02-18",
-          "price_expected": 1580.11,
-          "price_low": 1469.5,
-          "price_high": 1950.12,
+          "date": "2027-02-19",
+          "price_expected": 1061.83,
+          "price_low": 987.5,
+          "price_high": 1316.34,
           "type": "forecast"
         },
         {
-          "date": "2027-02-25",
-          "price_expected": 1625.76,
-          "price_low": 1511.95,
-          "price_high": 2032.2,
+          "date": "2027-02-26",
+          "price_expected": 1092.38,
+          "price_low": 1015.91,
+          "price_high": 1365.47,
+          "type": "forecast"
+        }
+      ]
+    },
+    {
+      "direction": "inbound",
+      "direction_label": "Rückflug",
+      "origin": "HAM",
+      "origin_label": "Phuket (HKT) → Hamburg",
+      "route_label": "HKT→HAM",
+      "from": "HKT",
+      "to": "HAM",
+      "cabin": "PREMIUM_ECONOMY",
+      "departure": "2027-03-04",
+      "days_until_departure": 90,
+      "current_price_eur": 1057.0,
+      "trend": {
+        "direction": "stable",
+        "weekly_change_pct": 0.22,
+        "data_points": 154
+      },
+      "booking_window": {
+        "factor_now": 0.96,
+        "phase": "früh – Sweet Spot nähert sich",
+        "optimal_days_before": "56–90"
+      },
+      "forecast": {
+        "in_30_days": {
+          "expected": 1061.54,
+          "low": 987.23,
+          "high": 1199.54
+        },
+        "in_60_days": {
+          "expected": 1108.87,
+          "low": 1031.25,
+          "high": 1305.82
+        },
+        "at_departure_if_wait": {
+          "expected": 1224.14,
+          "low": 1138.45,
+          "high": 1530.18
+        },
+        "change_30d_pct": 0.4,
+        "change_to_departure_pct": 15.8
+      },
+      "recommendation": "monitor",
+      "recommendation_de": "Preise beobachten; täglicher Tracker zeigt, ob sich Warten lohnt.",
+      "confidence": "high",
+      "projection_curve": [
+        {
+          "date": "2026-12-04",
+          "price_expected": 1057.0,
+          "price_low": 983.01,
+          "price_high": 1194.41,
+          "type": "actual"
+        },
+        {
+          "date": "2026-12-11",
+          "price_expected": 1056.81,
+          "price_low": 982.83,
+          "price_high": 1194.2,
+          "type": "forecast"
+        },
+        {
+          "date": "2026-12-18",
+          "price_expected": 1056.62,
+          "price_low": 982.66,
+          "price_high": 1193.98,
+          "type": "forecast"
+        },
+        {
+          "date": "2026-12-25",
+          "price_expected": 1056.97,
+          "price_low": 982.98,
+          "price_high": 1194.38,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-01",
+          "price_expected": 1060.53,
+          "price_low": 986.29,
+          "price_high": 1198.39,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-08",
+          "price_expected": 1065.02,
+          "price_low": 990.47,
+          "price_high": 1203.48,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-15",
+          "price_expected": 1075.19,
+          "price_low": 999.92,
+          "price_high": 1227.76,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-22",
+          "price_expected": 1085.98,
+          "price_low": 1009.96,
+          "price_high": 1252.2,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-01-29",
+          "price_expected": 1100.54,
+          "price_low": 1023.5,
+          "price_high": 1286.19,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-05",
+          "price_expected": 1115.74,
+          "price_low": 1037.64,
+          "price_high": 1322.22,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-12",
+          "price_expected": 1135.34,
+          "price_low": 1055.86,
+          "price_high": 1369.94,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-19",
+          "price_expected": 1159.97,
+          "price_low": 1078.77,
+          "price_high": 1431.6,
+          "type": "forecast"
+        },
+        {
+          "date": "2027-02-26",
+          "price_expected": 1192.78,
+          "price_low": 1109.29,
+          "price_high": 1490.98,
           "type": "forecast"
         }
       ]
