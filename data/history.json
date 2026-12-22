@@ -258830,5 +258830,100 @@
     ],
     "price_eur_per_person": 1360.0,
     "price_eur_total": 1360.0
+  },
+  {
+    "date": "2026-12-22",
+    "fetched_at_utc": "2026-12-22T13:07:16.748325+00:00",
+    "record_type": "combination",
+    "type": "combination",
+    "origin": "HAM",
+    "origin_label": "Hamburg",
+    "departure": "2027-02-06",
+    "return": "2027-03-06",
+    "cabin": "ECONOMY",
+    "outbound_airlines": [
+      "TG",
+      "TK"
+    ],
+    "inbound_airlines": [
+      "DE",
+      "PG"
+    ],
+    "outbound_price_eur": 677.0,
+    "inbound_price_eur": 1361.0,
+    "outbound_departure_time": "18:25",
+    "outbound_duration": "28h 55min",
+    "outbound_aircraft": "Airbus A321 (Sharklets)",
+    "outbound_aircraft_review_url": "https://www.aerolopa.com/tk",
+    "outbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20HAM%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+    "inbound_departure_time": "07:45",
+    "inbound_duration": "19h 25min",
+    "inbound_aircraft": "Airbus A319",
+    "inbound_aircraft_review_url": "https://www.aerolopa.com/",
+    "inbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20HAM%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+    "ground_mode": "Auto/Bahn",
+    "ground_hours": 1.0,
+    "ground_cost_eur": 25.0,
+    "overnight_needed": false,
+    "price_eur_total": 2063.0,
+    "price_eur_per_person": 2063.0,
+    "route": "Zuhause → HAM → BKK  |  HKT → HAM → Zuhause"
+  },
+  {
+    "date": "2026-12-22",
+    "fetched_at_utc": "2026-12-22T13:07:16.748325+00:00",
+    "record_type": "leg",
+    "direction": "outbound",
+    "from": "HAM",
+    "to": "BKK",
+    "origin": "HAM",
+    "route_label": "HAM→BKK",
+    "travel_date": "2027-02-06",
+    "cabin": "ECONOMY",
+    "airline_filter": "TG",
+    "airlines": [
+      "TG",
+      "TK"
+    ],
+    "price_eur_per_person": 677.0,
+    "price_eur_total": 677.0
+  },
+  {
+    "date": "2026-12-22",
+    "fetched_at_utc": "2026-12-22T13:07:16.748325+00:00",
+    "record_type": "leg",
+    "direction": "inbound",
+    "from": "HKT",
+    "to": "HAM",
+    "origin": "HAM",
+    "route_label": "HKT→HAM",
+    "travel_date": "2027-03-06",
+    "cabin": "ECONOMY",
+    "airline_filter": "DE",
+    "airlines": [
+      "DE",
+      "PG"
+    ],
+    "price_eur_per_person": 1361.0,
+    "price_eur_total": 1361.0
+  },
+  {
+    "date": "2026-12-22",
+    "fetched_at_utc": "2026-12-22T13:07:16.748325+00:00",
+    "record_type": "leg",
+    "direction": "inbound",
+    "from": "HKT",
+    "to": "CPH",
+    "origin": "CPH",
+    "route_label": "HKT→CPH",
+    "travel_date": "2027-03-06",
+    "cabin": "PREMIUM_ECONOMY",
+    "airline_filter": "TG",
+    "airlines": [
+      "OS",
+      "TG"
+    ],
+    "price_eur_per_person": 1589.0,
+    "price_eur_total": 1589.0
   }
 ]
