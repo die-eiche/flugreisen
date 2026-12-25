@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-24",
-  "fetched_at_utc": "2026-12-24T12:54:53.893226+00:00",
+  "fetched_at": "2026-12-25",
+  "fetched_at_utc": "2026-12-25T12:46:41.840725+00:00",
   "home_location": "Ahrensbök / Lübeck (23623)",
   "route_description": "Getrennte Flüge: Europa → Bangkok (BKK), Phuket (HKT) → Europa (inkl. Bodenkosten ab Zuhause)",
   "passengers": 1,
@@ -17,21 +17,75 @@
       "direction": "inbound",
       "from": "HKT",
       "to": "HAM",
-      "date": "2027-03-03",
-      "cabin": "PREMIUM_ECONOMY",
-      "airline_filter": "TG",
+      "date": "2027-03-06",
+      "cabin": "ECONOMY",
+      "airline_filter": "DE",
       "airlines": [
-        "OS",
-        "TG"
+        "DE"
+      ],
+      "primary_airline": "DE",
+      "price_eur_total": 1690.0,
+      "price_eur_per_person": 1690.0,
+      "departure_time": "10:30",
+      "arrival_time": "21:10",
+      "duration_minutes": 1000,
+      "duration": "16h 40min",
+      "stops": 1,
+      "aircraft": "Airbus A330-900neo",
+      "aircraft_all": [
+        "Airbus A330-900neo",
+        "Airbus A320"
+      ],
+      "segments": [
+        {
+          "airline": "DE",
+          "flight_number": "2369",
+          "from": "HKT",
+          "to": "FRA",
+          "departure_time": "10:30",
+          "arrival_time": "17:20",
+          "departure_datetime": "2027-03-06T10:30:00",
+          "arrival_datetime": "2027-03-06T17:20:00",
+          "duration_minutes": 770,
+          "duration": "12h 50min",
+          "aircraft": "Airbus A330-900neo"
+        },
+        {
+          "airline": "DE",
+          "flight_number": "4030",
+          "from": "FRA",
+          "to": "HAM",
+          "departure_time": "20:05",
+          "arrival_time": "21:10",
+          "departure_datetime": "2027-03-06T20:05:00",
+          "arrival_datetime": "2027-03-06T21:10:00",
+          "duration_minutes": 65,
+          "duration": "1h 5min",
+          "aircraft": "Airbus A320"
+        }
+      ],
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20HAM%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+      "aircraft_review_url": "https://www.aerolopa.com/"
+    },
+    {
+      "type": "leg",
+      "direction": "outbound",
+      "from": "CPH",
+      "to": "BKK",
+      "date": "2027-02-06",
+      "cabin": "PREMIUM_ECONOMY",
+      "airline_filter": null,
+      "airlines": [
+        "OS"
       ],
       "primary_airline": "OS",
-      "price_eur_total": 1316.0,
-      "price_eur_per_person": 1316.0,
-      "departure_time": "10:25",
-      "arrival_time": "21:55",
-      "duration_minutes": 1050,
-      "duration": "17h 30min",
-      "stops": 2,
+      "price_eur_total": 767.0,
+      "price_eur_per_person": 767.0,
+      "departure_time": "17:35",
+      "arrival_time": "12:20",
+      "duration_minutes": 765,
+      "duration": "12h 45min",
+      "stops": 1,
       "aircraft": "Airbus A320",
       "aircraft_all": [
         "Airbus A320",
@@ -39,66 +93,53 @@
       ],
       "segments": [
         {
-          "airline": "TG",
-          "flight_number": "204",
-          "from": "HKT",
-          "to": "BKK",
-          "departure_time": "10:25",
-          "arrival_time": "11:55",
-          "departure_datetime": "2027-03-03T10:25:00",
-          "arrival_datetime": "2027-03-03T11:55:00",
-          "duration_minutes": 90,
-          "duration": "1h 30min",
-          "aircraft": "Airbus A320"
-        },
-        {
           "airline": "OS",
-          "flight_number": "6",
-          "from": "BKK",
+          "flight_number": "996",
+          "from": "CPH",
           "to": "VIE",
-          "departure_time": "14:00",
-          "arrival_time": "19:35",
-          "departure_datetime": "2027-03-03T14:00:00",
-          "arrival_datetime": "2027-03-03T19:35:00",
-          "duration_minutes": 695,
-          "duration": "11h 35min",
-          "aircraft": "Boeing 777"
+          "departure_time": "17:35",
+          "arrival_time": "19:20",
+          "departure_datetime": "2027-02-06T17:35:00",
+          "arrival_datetime": "2027-02-06T19:20:00",
+          "duration_minutes": 105,
+          "duration": "1h 45min",
+          "aircraft": "Airbus A320"
         },
         {
           "airline": "OS",
-          "flight_number": "259",
+          "flight_number": "5",
           "from": "VIE",
-          "to": "HAM",
-          "departure_time": "20:20",
-          "arrival_time": "21:55",
-          "departure_datetime": "2027-03-03T20:20:00",
-          "arrival_datetime": "2027-03-03T21:55:00",
-          "duration_minutes": 95,
-          "duration": "1h 35min",
-          "aircraft": "Airbus A320"
+          "to": "BKK",
+          "departure_time": "20:15",
+          "arrival_time": "12:20",
+          "departure_datetime": "2027-02-06T20:15:00",
+          "arrival_datetime": "2027-02-07T12:20:00",
+          "duration_minutes": 605,
+          "duration": "10h 5min",
+          "aircraft": "Boeing 777"
         }
       ],
-      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20HAM%20from%20HKT%20on%202027-03-03&curr=EUR&hl=de&gl=DE",
-      "aircraft_review_url": "https://www.aerolopa.com/tg"
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "aircraft_review_url": "https://www.aerolopa.com/os"
     },
     {
       "type": "leg",
       "direction": "inbound",
       "from": "HKT",
       "to": "CPH",
-      "date": "2027-03-03",
-      "cabin": "BUSINESS",
+      "date": "2027-03-06",
+      "cabin": "PREMIUM_ECONOMY",
       "airline_filter": null,
       "airlines": [
         "EK"
       ],
       "primary_airline": "EK",
-      "price_eur_total": 1503.0,
-      "price_eur_per_person": 1503.0,
-      "departure_time": "19:05",
+      "price_eur_total": 975.0,
+      "price_eur_per_person": 975.0,
+      "departure_time": "23:50",
       "arrival_time": "12:30",
-      "duration_minutes": 1405,
-      "duration": "23h 25min",
+      "duration_minutes": 1120,
+      "duration": "18h 40min",
       "stops": 1,
       "aircraft": "Boeing 777",
       "aircraft_all": [
@@ -108,15 +149,15 @@
       "segments": [
         {
           "airline": "EK",
-          "flight_number": "379",
+          "flight_number": "397",
           "from": "HKT",
           "to": "DXB",
-          "departure_time": "19:05",
-          "arrival_time": "22:40",
-          "departure_datetime": "2027-03-03T19:05:00",
-          "arrival_datetime": "2027-03-03T22:40:00",
-          "duration_minutes": 395,
-          "duration": "6h 35min",
+          "departure_time": "23:50",
+          "arrival_time": "03:15",
+          "departure_datetime": "2027-03-06T23:50:00",
+          "arrival_datetime": "2027-03-07T03:15:00",
+          "duration_minutes": 385,
+          "duration": "6h 25min",
           "aircraft": "Boeing 777"
         },
         {
@@ -126,14 +167,14 @@
           "to": "CPH",
           "departure_time": "08:30",
           "arrival_time": "12:30",
-          "departure_datetime": "2027-03-04T08:30:00",
-          "arrival_datetime": "2027-03-04T12:30:00",
+          "departure_datetime": "2027-03-07T08:30:00",
+          "arrival_datetime": "2027-03-07T12:30:00",
           "duration_minutes": 420,
           "duration": "7h",
           "aircraft": "Airbus A380"
         }
       ],
-      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-03&curr=EUR&hl=de&gl=DE",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
       "aircraft_review_url": "https://www.aerolopa.com/ek"
     },
     {
@@ -141,385 +182,690 @@
       "direction": "inbound",
       "from": "HKT",
       "to": "CPH",
-      "date": "2027-03-03",
-      "cabin": "BUSINESS",
+      "date": "2027-03-06",
+      "cabin": "PREMIUM_ECONOMY",
       "airline_filter": "TG",
       "airlines": [
-        "LH",
+        "OS",
         "TG"
       ],
-      "primary_airline": "TG",
-      "price_eur_total": 2277.0,
-      "price_eur_per_person": 2277.0,
-      "departure_time": "17:10",
-      "arrival_time": "09:25",
-      "duration_minutes": 1335,
-      "duration": "22h 15min",
+      "primary_airline": "OS",
+      "price_eur_total": 1594.0,
+      "price_eur_per_person": 1594.0,
+      "departure_time": "20:40",
+      "arrival_time": "16:50",
+      "duration_minutes": 1570,
+      "duration": "26h 10min",
       "stops": 2,
       "aircraft": "Airbus A320",
       "aircraft_all": [
         "Airbus A320",
-        "Boeing 777",
-        "Airbus A319"
+        "Boeing 777"
       ],
       "segments": [
         {
           "airline": "TG",
-          "flight_number": "216",
+          "flight_number": "222",
           "from": "HKT",
           "to": "BKK",
-          "departure_time": "17:10",
-          "arrival_time": "18:40",
-          "departure_datetime": "2027-03-03T17:10:00",
-          "arrival_datetime": "2027-03-03T18:40:00",
-          "duration_minutes": 90,
-          "duration": "1h 30min",
+          "departure_time": "20:40",
+          "arrival_time": "22:15",
+          "departure_datetime": "2027-03-06T20:40:00",
+          "arrival_datetime": "2027-03-06T22:15:00",
+          "duration_minutes": 95,
+          "duration": "1h 35min",
           "aircraft": "Airbus A320"
         },
         {
-          "airline": "TG",
-          "flight_number": "920",
+          "airline": "OS",
+          "flight_number": "8",
           "from": "BKK",
-          "to": "FRA",
-          "departure_time": "23:40",
-          "arrival_time": "05:55",
-          "departure_datetime": "2027-03-03T23:40:00",
-          "arrival_datetime": "2027-03-04T05:55:00",
-          "duration_minutes": 735,
-          "duration": "12h 15min",
+          "to": "VIE",
+          "departure_time": "23:50",
+          "arrival_time": "05:25",
+          "departure_datetime": "2027-03-06T23:50:00",
+          "arrival_datetime": "2027-03-07T05:25:00",
+          "duration_minutes": 695,
+          "duration": "11h 35min",
           "aircraft": "Boeing 777"
         },
         {
-          "airline": "LH",
-          "flight_number": "822",
-          "from": "FRA",
+          "airline": "OS",
+          "flight_number": "995",
+          "from": "VIE",
           "to": "CPH",
-          "departure_time": "08:00",
-          "arrival_time": "09:25",
-          "departure_datetime": "2027-03-04T08:00:00",
-          "arrival_datetime": "2027-03-04T09:25:00",
-          "duration_minutes": 85,
-          "duration": "1h 25min",
-          "aircraft": "Airbus A319"
+          "departure_time": "15:05",
+          "arrival_time": "16:50",
+          "departure_datetime": "2027-03-07T15:05:00",
+          "arrival_datetime": "2027-03-07T16:50:00",
+          "duration_minutes": 105,
+          "duration": "1h 45min",
+          "aircraft": "Airbus A320"
         }
       ],
-      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-03&curr=EUR&hl=de&gl=DE",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
       "aircraft_review_url": "https://www.aerolopa.com/tg"
     },
     {
       "type": "leg",
       "direction": "inbound",
       "from": "HKT",
-      "to": "FRA",
-      "date": "2027-03-03",
+      "to": "CPH",
+      "date": "2027-03-06",
       "cabin": "PREMIUM_ECONOMY",
       "airline_filter": "DE",
       "airlines": [
         "DE",
-        "PG"
+        "LH"
       ],
       "primary_airline": "DE",
-      "price_eur_total": 1080.0,
-      "price_eur_per_person": 1080.0,
-      "departure_time": "07:45",
-      "arrival_time": "18:25",
-      "duration_minutes": 1000,
-      "duration": "16h 40min",
+      "price_eur_total": 1940.0,
+      "price_eur_per_person": 1940.0,
+      "departure_time": "10:30",
+      "arrival_time": "23:45",
+      "duration_minutes": 1155,
+      "duration": "19h 15min",
       "stops": 1,
-      "aircraft": "Airbus A319",
+      "aircraft": "Airbus A330-900neo",
       "aircraft_all": [
-        "Airbus A319",
-        "Airbus A330-900neo"
+        "Airbus A330-900neo",
+        "Airbus A320"
       ],
       "segments": [
         {
-          "airline": "PG",
-          "flight_number": "270",
-          "from": "HKT",
-          "to": "BKK",
-          "departure_time": "07:45",
-          "arrival_time": "09:20",
-          "departure_datetime": "2027-03-03T07:45:00",
-          "arrival_datetime": "2027-03-03T09:20:00",
-          "duration_minutes": 95,
-          "duration": "1h 35min",
-          "aircraft": "Airbus A319"
-        },
-        {
           "airline": "DE",
-          "flight_number": "2575",
-          "from": "BKK",
+          "flight_number": "2369",
+          "from": "HKT",
           "to": "FRA",
-          "departure_time": "11:35",
-          "arrival_time": "18:25",
-          "departure_datetime": "2027-03-03T11:35:00",
-          "arrival_datetime": "2027-03-03T18:25:00",
+          "departure_time": "10:30",
+          "arrival_time": "17:20",
+          "departure_datetime": "2027-03-06T10:30:00",
+          "arrival_datetime": "2027-03-06T17:20:00",
           "duration_minutes": 770,
           "duration": "12h 50min",
           "aircraft": "Airbus A330-900neo"
+        },
+        {
+          "airline": "LH",
+          "flight_number": "830",
+          "from": "FRA",
+          "to": "CPH",
+          "departure_time": "22:20",
+          "arrival_time": "23:45",
+          "departure_datetime": "2027-03-06T22:20:00",
+          "arrival_datetime": "2027-03-06T23:45:00",
+          "duration_minutes": 85,
+          "duration": "1h 25min",
+          "aircraft": "Airbus A320"
         }
       ],
-      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20FRA%20from%20HKT%20on%202027-03-03&curr=EUR&hl=de&gl=DE",
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
       "aircraft_review_url": "https://www.aerolopa.com/"
+    },
+    {
+      "type": "leg",
+      "direction": "outbound",
+      "from": "CPH",
+      "to": "BKK",
+      "date": "2027-02-06",
+      "cabin": "BUSINESS",
+      "airline_filter": null,
+      "airlines": [
+        "EY"
+      ],
+      "primary_airline": "EY",
+      "price_eur_total": 1242.0,
+      "price_eur_per_person": 1242.0,
+      "departure_time": "10:15",
+      "arrival_time": "06:35",
+      "duration_minutes": 860,
+      "duration": "14h 20min",
+      "stops": 1,
+      "aircraft": "Boeing 787-10",
+      "aircraft_all": [
+        "Boeing 787-10",
+        "Airbus A380"
+      ],
+      "segments": [
+        {
+          "airline": "EY",
+          "flight_number": "178",
+          "from": "CPH",
+          "to": "AUH",
+          "departure_time": "10:15",
+          "arrival_time": "19:30",
+          "departure_datetime": "2027-02-06T10:15:00",
+          "arrival_datetime": "2027-02-06T19:30:00",
+          "duration_minutes": 375,
+          "duration": "6h 15min",
+          "aircraft": "Boeing 787-10"
+        },
+        {
+          "airline": "EY",
+          "flight_number": "402",
+          "from": "AUH",
+          "to": "BKK",
+          "departure_time": "21:20",
+          "arrival_time": "06:35",
+          "departure_datetime": "2027-02-06T21:20:00",
+          "arrival_datetime": "2027-02-07T06:35:00",
+          "duration_minutes": 375,
+          "duration": "6h 15min",
+          "aircraft": "Airbus A380"
+        }
+      ],
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "aircraft_review_url": "https://www.aerolopa.com/ey"
+    },
+    {
+      "type": "leg",
+      "direction": "inbound",
+      "from": "HKT",
+      "to": "CPH",
+      "date": "2027-03-06",
+      "cabin": "BUSINESS",
+      "airline_filter": null,
+      "airlines": [
+        "EK"
+      ],
+      "primary_airline": "EK",
+      "price_eur_total": 1500.0,
+      "price_eur_per_person": 1500.0,
+      "departure_time": "09:20",
+      "arrival_time": "12:30",
+      "duration_minutes": 1990,
+      "duration": "33h 10min",
+      "stops": 1,
+      "aircraft": "Airbus A350",
+      "aircraft_all": [
+        "Airbus A350",
+        "Airbus A380"
+      ],
+      "segments": [
+        {
+          "airline": "EK",
+          "flight_number": "391",
+          "from": "HKT",
+          "to": "DXB",
+          "departure_time": "09:20",
+          "arrival_time": "12:55",
+          "departure_datetime": "2027-03-06T09:20:00",
+          "arrival_datetime": "2027-03-06T12:55:00",
+          "duration_minutes": 395,
+          "duration": "6h 35min",
+          "aircraft": "Airbus A350"
+        },
+        {
+          "airline": "EK",
+          "flight_number": "151",
+          "from": "DXB",
+          "to": "CPH",
+          "departure_time": "08:30",
+          "arrival_time": "12:30",
+          "departure_datetime": "2027-03-07T08:30:00",
+          "arrival_datetime": "2027-03-07T12:30:00",
+          "duration_minutes": 420,
+          "duration": "7h",
+          "aircraft": "Airbus A380"
+        }
+      ],
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+      "aircraft_review_url": "https://www.aerolopa.com/ek"
+    },
+    {
+      "type": "leg",
+      "direction": "outbound",
+      "from": "CPH",
+      "to": "BKK",
+      "date": "2027-02-06",
+      "cabin": "BUSINESS",
+      "airline_filter": "TG",
+      "airlines": [
+        "TG"
+      ],
+      "primary_airline": "TG",
+      "price_eur_total": 1358.0,
+      "price_eur_per_person": 1358.0,
+      "departure_time": "13:50",
+      "arrival_time": "06:20",
+      "duration_minutes": 630,
+      "duration": "10h 30min",
+      "stops": 0,
+      "aircraft": "Boeing 777",
+      "aircraft_all": [
+        "Boeing 777"
+      ],
+      "segments": [
+        {
+          "airline": "TG",
+          "flight_number": "951",
+          "from": "CPH",
+          "to": "BKK",
+          "departure_time": "13:50",
+          "arrival_time": "06:20",
+          "departure_datetime": "2027-02-06T13:50:00",
+          "arrival_datetime": "2027-02-07T06:20:00",
+          "duration_minutes": 630,
+          "duration": "10h 30min",
+          "aircraft": "Boeing 777"
+        }
+      ],
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "aircraft_review_url": "https://www.aerolopa.com/tg"
+    },
+    {
+      "type": "leg",
+      "direction": "outbound",
+      "from": "CPH",
+      "to": "BKK",
+      "date": "2027-02-06",
+      "cabin": "ECONOMY",
+      "airline_filter": null,
+      "airlines": [
+        "GF",
+        "TK"
+      ],
+      "primary_airline": "GF",
+      "price_eur_total": 530.0,
+      "price_eur_per_person": 530.0,
+      "departure_time": "06:20",
+      "arrival_time": "09:20",
+      "duration_minutes": 1260,
+      "duration": "21h",
+      "stops": 2,
+      "aircraft": "Airbus A320",
+      "aircraft_all": [
+        "Airbus A320",
+        "Airbus A320neo",
+        "Boeing 787"
+      ],
+      "segments": [
+        {
+          "airline": "TK",
+          "flight_number": "1788",
+          "from": "CPH",
+          "to": "IST",
+          "departure_time": "06:20",
+          "arrival_time": "11:40",
+          "departure_datetime": "2027-02-06T06:20:00",
+          "arrival_datetime": "2027-02-06T11:40:00",
+          "duration_minutes": 200,
+          "duration": "3h 20min",
+          "aircraft": "Airbus A320"
+        },
+        {
+          "airline": "GF",
+          "flight_number": "44",
+          "from": "IST",
+          "to": "BAH",
+          "departure_time": "16:20",
+          "arrival_time": "20:15",
+          "departure_datetime": "2027-02-06T16:20:00",
+          "arrival_datetime": "2027-02-06T20:15:00",
+          "duration_minutes": 235,
+          "duration": "3h 55min",
+          "aircraft": "Airbus A320neo"
+        },
+        {
+          "airline": "GF",
+          "flight_number": "152",
+          "from": "BAH",
+          "to": "BKK",
+          "departure_time": "22:45",
+          "arrival_time": "09:20",
+          "departure_datetime": "2027-02-06T22:45:00",
+          "arrival_datetime": "2027-02-07T09:20:00",
+          "duration_minutes": 395,
+          "duration": "6h 35min",
+          "aircraft": "Boeing 787"
+        }
+      ],
+      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "aircraft_review_url": "https://www.aerolopa.com/tk"
     }
   ],
-  "combinations": [],
+  "combinations": [
+    {
+      "type": "combination",
+      "origin": "CPH",
+      "origin_label": "Kopenhagen",
+      "departure": "2027-02-06",
+      "return": "2027-03-06",
+      "cabin": "PREMIUM_ECONOMY",
+      "outbound_airlines": [
+        "OS"
+      ],
+      "inbound_airlines": [
+        "EK"
+      ],
+      "outbound_price_eur": 767.0,
+      "inbound_price_eur": 975.0,
+      "outbound_departure_time": "17:35",
+      "outbound_duration": "12h 45min",
+      "outbound_aircraft": "Airbus A320",
+      "outbound_aircraft_review_url": "https://www.aerolopa.com/os",
+      "outbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "inbound_departure_time": "23:50",
+      "inbound_duration": "18h 40min",
+      "inbound_aircraft": "Boeing 777",
+      "inbound_aircraft_review_url": "https://www.aerolopa.com/ek",
+      "inbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+      "ground_mode": "Bahn",
+      "ground_hours": 6.0,
+      "ground_cost_eur": 45.0,
+      "overnight_needed": false,
+      "price_eur_total": 1787.0,
+      "price_eur_per_person": 1787.0,
+      "route": "Zuhause → CPH → BKK  |  HKT → CPH → Zuhause"
+    },
+    {
+      "type": "combination",
+      "origin": "CPH",
+      "origin_label": "Kopenhagen",
+      "departure": "2027-02-06",
+      "return": "2027-03-06",
+      "cabin": "PREMIUM_ECONOMY",
+      "outbound_airlines": [
+        "OS"
+      ],
+      "inbound_airlines": [
+        "OS",
+        "TG"
+      ],
+      "outbound_price_eur": 767.0,
+      "inbound_price_eur": 1594.0,
+      "outbound_departure_time": "17:35",
+      "outbound_duration": "12h 45min",
+      "outbound_aircraft": "Airbus A320",
+      "outbound_aircraft_review_url": "https://www.aerolopa.com/os",
+      "outbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "inbound_departure_time": "20:40",
+      "inbound_duration": "26h 10min",
+      "inbound_aircraft": "Airbus A320",
+      "inbound_aircraft_review_url": "https://www.aerolopa.com/tg",
+      "inbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+      "ground_mode": "Bahn",
+      "ground_hours": 6.0,
+      "ground_cost_eur": 45.0,
+      "overnight_needed": false,
+      "price_eur_total": 2406.0,
+      "price_eur_per_person": 2406.0,
+      "route": "Zuhause → CPH → BKK  |  HKT → CPH → Zuhause"
+    },
+    {
+      "type": "combination",
+      "origin": "CPH",
+      "origin_label": "Kopenhagen",
+      "departure": "2027-02-06",
+      "return": "2027-03-06",
+      "cabin": "PREMIUM_ECONOMY",
+      "outbound_airlines": [
+        "OS"
+      ],
+      "inbound_airlines": [
+        "DE",
+        "LH"
+      ],
+      "outbound_price_eur": 767.0,
+      "inbound_price_eur": 1940.0,
+      "outbound_departure_time": "17:35",
+      "outbound_duration": "12h 45min",
+      "outbound_aircraft": "Airbus A320",
+      "outbound_aircraft_review_url": "https://www.aerolopa.com/os",
+      "outbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "inbound_departure_time": "10:30",
+      "inbound_duration": "19h 15min",
+      "inbound_aircraft": "Airbus A330-900neo",
+      "inbound_aircraft_review_url": "https://www.aerolopa.com/",
+      "inbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+      "ground_mode": "Bahn",
+      "ground_hours": 6.0,
+      "ground_cost_eur": 45.0,
+      "overnight_needed": false,
+      "price_eur_total": 2752.0,
+      "price_eur_per_person": 2752.0,
+      "route": "Zuhause → CPH → BKK  |  HKT → CPH → Zuhause"
+    },
+    {
+      "type": "combination",
+      "origin": "CPH",
+      "origin_label": "Kopenhagen",
+      "departure": "2027-02-06",
+      "return": "2027-03-06",
+      "cabin": "BUSINESS",
+      "outbound_airlines": [
+        "EY"
+      ],
+      "inbound_airlines": [
+        "EK"
+      ],
+      "outbound_price_eur": 1242.0,
+      "inbound_price_eur": 1500.0,
+      "outbound_departure_time": "10:15",
+      "outbound_duration": "14h 20min",
+      "outbound_aircraft": "Boeing 787-10",
+      "outbound_aircraft_review_url": "https://www.aerolopa.com/ey",
+      "outbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "inbound_departure_time": "09:20",
+      "inbound_duration": "33h 10min",
+      "inbound_aircraft": "Airbus A350",
+      "inbound_aircraft_review_url": "https://www.aerolopa.com/ek",
+      "inbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+      "ground_mode": "Bahn",
+      "ground_hours": 6.0,
+      "ground_cost_eur": 45.0,
+      "overnight_needed": false,
+      "price_eur_total": 2787.0,
+      "price_eur_per_person": 2787.0,
+      "route": "Zuhause → CPH → BKK  |  HKT → CPH → Zuhause"
+    },
+    {
+      "type": "combination",
+      "origin": "CPH",
+      "origin_label": "Kopenhagen",
+      "departure": "2027-02-06",
+      "return": "2027-03-06",
+      "cabin": "BUSINESS",
+      "outbound_airlines": [
+        "TG"
+      ],
+      "inbound_airlines": [
+        "EK"
+      ],
+      "outbound_price_eur": 1358.0,
+      "inbound_price_eur": 1500.0,
+      "outbound_departure_time": "13:50",
+      "outbound_duration": "10h 30min",
+      "outbound_aircraft": "Boeing 777",
+      "outbound_aircraft_review_url": "https://www.aerolopa.com/tg",
+      "outbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "inbound_departure_time": "09:20",
+      "inbound_duration": "33h 10min",
+      "inbound_aircraft": "Airbus A350",
+      "inbound_aircraft_review_url": "https://www.aerolopa.com/ek",
+      "inbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+      "ground_mode": "Bahn",
+      "ground_hours": 6.0,
+      "ground_cost_eur": 45.0,
+      "overnight_needed": false,
+      "price_eur_total": 2903.0,
+      "price_eur_per_person": 2903.0,
+      "route": "Zuhause → CPH → BKK  |  HKT → CPH → Zuhause"
+    }
+  ],
   "open_jaw": [],
   "results": [
     {
-      "type": "leg",
-      "direction": "inbound",
-      "from": "HKT",
-      "to": "HAM",
-      "date": "2027-03-03",
+      "type": "combination",
+      "origin": "CPH",
+      "origin_label": "Kopenhagen",
+      "departure": "2027-02-06",
+      "return": "2027-03-06",
       "cabin": "PREMIUM_ECONOMY",
-      "airline_filter": "TG",
-      "airlines": [
+      "outbound_airlines": [
+        "OS"
+      ],
+      "inbound_airlines": [
+        "EK"
+      ],
+      "outbound_price_eur": 767.0,
+      "inbound_price_eur": 975.0,
+      "outbound_departure_time": "17:35",
+      "outbound_duration": "12h 45min",
+      "outbound_aircraft": "Airbus A320",
+      "outbound_aircraft_review_url": "https://www.aerolopa.com/os",
+      "outbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "inbound_departure_time": "23:50",
+      "inbound_duration": "18h 40min",
+      "inbound_aircraft": "Boeing 777",
+      "inbound_aircraft_review_url": "https://www.aerolopa.com/ek",
+      "inbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+      "ground_mode": "Bahn",
+      "ground_hours": 6.0,
+      "ground_cost_eur": 45.0,
+      "overnight_needed": false,
+      "price_eur_total": 1787.0,
+      "price_eur_per_person": 1787.0,
+      "route": "Zuhause → CPH → BKK  |  HKT → CPH → Zuhause"
+    },
+    {
+      "type": "combination",
+      "origin": "CPH",
+      "origin_label": "Kopenhagen",
+      "departure": "2027-02-06",
+      "return": "2027-03-06",
+      "cabin": "PREMIUM_ECONOMY",
+      "outbound_airlines": [
+        "OS"
+      ],
+      "inbound_airlines": [
         "OS",
         "TG"
       ],
-      "primary_airline": "OS",
-      "price_eur_total": 1316.0,
-      "price_eur_per_person": 1316.0,
-      "departure_time": "10:25",
-      "arrival_time": "21:55",
-      "duration_minutes": 1050,
-      "duration": "17h 30min",
-      "stops": 2,
-      "aircraft": "Airbus A320",
-      "aircraft_all": [
-        "Airbus A320",
-        "Boeing 777"
-      ],
-      "segments": [
-        {
-          "airline": "TG",
-          "flight_number": "204",
-          "from": "HKT",
-          "to": "BKK",
-          "departure_time": "10:25",
-          "arrival_time": "11:55",
-          "departure_datetime": "2027-03-03T10:25:00",
-          "arrival_datetime": "2027-03-03T11:55:00",
-          "duration_minutes": 90,
-          "duration": "1h 30min",
-          "aircraft": "Airbus A320"
-        },
-        {
-          "airline": "OS",
-          "flight_number": "6",
-          "from": "BKK",
-          "to": "VIE",
-          "departure_time": "14:00",
-          "arrival_time": "19:35",
-          "departure_datetime": "2027-03-03T14:00:00",
-          "arrival_datetime": "2027-03-03T19:35:00",
-          "duration_minutes": 695,
-          "duration": "11h 35min",
-          "aircraft": "Boeing 777"
-        },
-        {
-          "airline": "OS",
-          "flight_number": "259",
-          "from": "VIE",
-          "to": "HAM",
-          "departure_time": "20:20",
-          "arrival_time": "21:55",
-          "departure_datetime": "2027-03-03T20:20:00",
-          "arrival_datetime": "2027-03-03T21:55:00",
-          "duration_minutes": 95,
-          "duration": "1h 35min",
-          "aircraft": "Airbus A320"
-        }
-      ],
-      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20HAM%20from%20HKT%20on%202027-03-03&curr=EUR&hl=de&gl=DE",
-      "aircraft_review_url": "https://www.aerolopa.com/tg"
+      "outbound_price_eur": 767.0,
+      "inbound_price_eur": 1594.0,
+      "outbound_departure_time": "17:35",
+      "outbound_duration": "12h 45min",
+      "outbound_aircraft": "Airbus A320",
+      "outbound_aircraft_review_url": "https://www.aerolopa.com/os",
+      "outbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "inbound_departure_time": "20:40",
+      "inbound_duration": "26h 10min",
+      "inbound_aircraft": "Airbus A320",
+      "inbound_aircraft_review_url": "https://www.aerolopa.com/tg",
+      "inbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+      "ground_mode": "Bahn",
+      "ground_hours": 6.0,
+      "ground_cost_eur": 45.0,
+      "overnight_needed": false,
+      "price_eur_total": 2406.0,
+      "price_eur_per_person": 2406.0,
+      "route": "Zuhause → CPH → BKK  |  HKT → CPH → Zuhause"
     },
     {
-      "type": "leg",
-      "direction": "inbound",
-      "from": "HKT",
-      "to": "CPH",
-      "date": "2027-03-03",
+      "type": "combination",
+      "origin": "CPH",
+      "origin_label": "Kopenhagen",
+      "departure": "2027-02-06",
+      "return": "2027-03-06",
+      "cabin": "PREMIUM_ECONOMY",
+      "outbound_airlines": [
+        "OS"
+      ],
+      "inbound_airlines": [
+        "DE",
+        "LH"
+      ],
+      "outbound_price_eur": 767.0,
+      "inbound_price_eur": 1940.0,
+      "outbound_departure_time": "17:35",
+      "outbound_duration": "12h 45min",
+      "outbound_aircraft": "Airbus A320",
+      "outbound_aircraft_review_url": "https://www.aerolopa.com/os",
+      "outbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "inbound_departure_time": "10:30",
+      "inbound_duration": "19h 15min",
+      "inbound_aircraft": "Airbus A330-900neo",
+      "inbound_aircraft_review_url": "https://www.aerolopa.com/",
+      "inbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+      "ground_mode": "Bahn",
+      "ground_hours": 6.0,
+      "ground_cost_eur": 45.0,
+      "overnight_needed": false,
+      "price_eur_total": 2752.0,
+      "price_eur_per_person": 2752.0,
+      "route": "Zuhause → CPH → BKK  |  HKT → CPH → Zuhause"
+    },
+    {
+      "type": "combination",
+      "origin": "CPH",
+      "origin_label": "Kopenhagen",
+      "departure": "2027-02-06",
+      "return": "2027-03-06",
       "cabin": "BUSINESS",
-      "airline_filter": null,
-      "airlines": [
+      "outbound_airlines": [
+        "EY"
+      ],
+      "inbound_airlines": [
         "EK"
       ],
-      "primary_airline": "EK",
-      "price_eur_total": 1503.0,
-      "price_eur_per_person": 1503.0,
-      "departure_time": "19:05",
-      "arrival_time": "12:30",
-      "duration_minutes": 1405,
-      "duration": "23h 25min",
-      "stops": 1,
-      "aircraft": "Boeing 777",
-      "aircraft_all": [
-        "Boeing 777",
-        "Airbus A380"
-      ],
-      "segments": [
-        {
-          "airline": "EK",
-          "flight_number": "379",
-          "from": "HKT",
-          "to": "DXB",
-          "departure_time": "19:05",
-          "arrival_time": "22:40",
-          "departure_datetime": "2027-03-03T19:05:00",
-          "arrival_datetime": "2027-03-03T22:40:00",
-          "duration_minutes": 395,
-          "duration": "6h 35min",
-          "aircraft": "Boeing 777"
-        },
-        {
-          "airline": "EK",
-          "flight_number": "151",
-          "from": "DXB",
-          "to": "CPH",
-          "departure_time": "08:30",
-          "arrival_time": "12:30",
-          "departure_datetime": "2027-03-04T08:30:00",
-          "arrival_datetime": "2027-03-04T12:30:00",
-          "duration_minutes": 420,
-          "duration": "7h",
-          "aircraft": "Airbus A380"
-        }
-      ],
-      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-03&curr=EUR&hl=de&gl=DE",
-      "aircraft_review_url": "https://www.aerolopa.com/ek"
+      "outbound_price_eur": 1242.0,
+      "inbound_price_eur": 1500.0,
+      "outbound_departure_time": "10:15",
+      "outbound_duration": "14h 20min",
+      "outbound_aircraft": "Boeing 787-10",
+      "outbound_aircraft_review_url": "https://www.aerolopa.com/ey",
+      "outbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "inbound_departure_time": "09:20",
+      "inbound_duration": "33h 10min",
+      "inbound_aircraft": "Airbus A350",
+      "inbound_aircraft_review_url": "https://www.aerolopa.com/ek",
+      "inbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+      "ground_mode": "Bahn",
+      "ground_hours": 6.0,
+      "ground_cost_eur": 45.0,
+      "overnight_needed": false,
+      "price_eur_total": 2787.0,
+      "price_eur_per_person": 2787.0,
+      "route": "Zuhause → CPH → BKK  |  HKT → CPH → Zuhause"
     },
     {
-      "type": "leg",
-      "direction": "inbound",
-      "from": "HKT",
-      "to": "CPH",
-      "date": "2027-03-03",
+      "type": "combination",
+      "origin": "CPH",
+      "origin_label": "Kopenhagen",
+      "departure": "2027-02-06",
+      "return": "2027-03-06",
       "cabin": "BUSINESS",
-      "airline_filter": "TG",
-      "airlines": [
-        "LH",
+      "outbound_airlines": [
         "TG"
       ],
-      "primary_airline": "TG",
-      "price_eur_total": 2277.0,
-      "price_eur_per_person": 2277.0,
-      "departure_time": "17:10",
-      "arrival_time": "09:25",
-      "duration_minutes": 1335,
-      "duration": "22h 15min",
-      "stops": 2,
-      "aircraft": "Airbus A320",
-      "aircraft_all": [
-        "Airbus A320",
-        "Boeing 777",
-        "Airbus A319"
+      "inbound_airlines": [
+        "EK"
       ],
-      "segments": [
-        {
-          "airline": "TG",
-          "flight_number": "216",
-          "from": "HKT",
-          "to": "BKK",
-          "departure_time": "17:10",
-          "arrival_time": "18:40",
-          "departure_datetime": "2027-03-03T17:10:00",
-          "arrival_datetime": "2027-03-03T18:40:00",
-          "duration_minutes": 90,
-          "duration": "1h 30min",
-          "aircraft": "Airbus A320"
-        },
-        {
-          "airline": "TG",
-          "flight_number": "920",
-          "from": "BKK",
-          "to": "FRA",
-          "departure_time": "23:40",
-          "arrival_time": "05:55",
-          "departure_datetime": "2027-03-03T23:40:00",
-          "arrival_datetime": "2027-03-04T05:55:00",
-          "duration_minutes": 735,
-          "duration": "12h 15min",
-          "aircraft": "Boeing 777"
-        },
-        {
-          "airline": "LH",
-          "flight_number": "822",
-          "from": "FRA",
-          "to": "CPH",
-          "departure_time": "08:00",
-          "arrival_time": "09:25",
-          "departure_datetime": "2027-03-04T08:00:00",
-          "arrival_datetime": "2027-03-04T09:25:00",
-          "duration_minutes": 85,
-          "duration": "1h 25min",
-          "aircraft": "Airbus A319"
-        }
-      ],
-      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-03&curr=EUR&hl=de&gl=DE",
-      "aircraft_review_url": "https://www.aerolopa.com/tg"
-    },
-    {
-      "type": "leg",
-      "direction": "inbound",
-      "from": "HKT",
-      "to": "FRA",
-      "date": "2027-03-03",
-      "cabin": "PREMIUM_ECONOMY",
-      "airline_filter": "DE",
-      "airlines": [
-        "DE",
-        "PG"
-      ],
-      "primary_airline": "DE",
-      "price_eur_total": 1080.0,
-      "price_eur_per_person": 1080.0,
-      "departure_time": "07:45",
-      "arrival_time": "18:25",
-      "duration_minutes": 1000,
-      "duration": "16h 40min",
-      "stops": 1,
-      "aircraft": "Airbus A319",
-      "aircraft_all": [
-        "Airbus A319",
-        "Airbus A330-900neo"
-      ],
-      "segments": [
-        {
-          "airline": "PG",
-          "flight_number": "270",
-          "from": "HKT",
-          "to": "BKK",
-          "departure_time": "07:45",
-          "arrival_time": "09:20",
-          "departure_datetime": "2027-03-03T07:45:00",
-          "arrival_datetime": "2027-03-03T09:20:00",
-          "duration_minutes": 95,
-          "duration": "1h 35min",
-          "aircraft": "Airbus A319"
-        },
-        {
-          "airline": "DE",
-          "flight_number": "2575",
-          "from": "BKK",
-          "to": "FRA",
-          "departure_time": "11:35",
-          "arrival_time": "18:25",
-          "departure_datetime": "2027-03-03T11:35:00",
-          "arrival_datetime": "2027-03-03T18:25:00",
-          "duration_minutes": 770,
-          "duration": "12h 50min",
-          "aircraft": "Airbus A330-900neo"
-        }
-      ],
-      "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20FRA%20from%20HKT%20on%202027-03-03&curr=EUR&hl=de&gl=DE",
-      "aircraft_review_url": "https://www.aerolopa.com/"
+      "outbound_price_eur": 1358.0,
+      "inbound_price_eur": 1500.0,
+      "outbound_departure_time": "13:50",
+      "outbound_duration": "10h 30min",
+      "outbound_aircraft": "Boeing 777",
+      "outbound_aircraft_review_url": "https://www.aerolopa.com/tg",
+      "outbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20CPH%20on%202027-02-06&curr=EUR&hl=de&gl=DE",
+      "inbound_departure_time": "09:20",
+      "inbound_duration": "33h 10min",
+      "inbound_aircraft": "Airbus A350",
+      "inbound_aircraft_review_url": "https://www.aerolopa.com/ek",
+      "inbound_booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20CPH%20from%20HKT%20on%202027-03-06&curr=EUR&hl=de&gl=DE",
+      "ground_mode": "Bahn",
+      "ground_hours": 6.0,
+      "ground_cost_eur": 45.0,
+      "overnight_needed": false,
+      "price_eur_total": 2903.0,
+      "price_eur_per_person": 2903.0,
+      "route": "Zuhause → CPH → BKK  |  HKT → CPH → Zuhause"
     }
   ],
   "forecast": {
-    "generated_at": "2026-12-24",
-    "generated_at_utc": "2026-12-24T13:02:08.486736+00:00",
+    "generated_at": "2026-12-25",
+    "generated_at_utc": "2026-12-25T12:53:08.135057+00:00",
     "methodology": {
       "sources": [
         "Eigene Preishistorie je Einzelstrecke (tägliche Tracker-Daten, lineare Regression)",
@@ -530,569 +876,570 @@
       "model_version": "1.2"
     },
     "summary": {
-      "headline_de": "Rückflug HKT→FRA: 1.080 €",
-      "best_outbound": null,
-      "best_inbound": "HKT→FRA",
-      "expected_in_30_days": 1119.9,
-      "expected_change_30d_pct": 3.7,
-      "expected_at_departure": 1265.54,
+      "headline_de": "Hinflug CPH→BKK: 767 € · Rückflug HKT→CPH: 975 €",
+      "best_outbound": "CPH→BKK",
+      "best_inbound": "HKT→CPH",
+      "expected_in_30_days": 831.47,
+      "expected_change_30d_pct": 8.4,
+      "expected_at_departure": 880.77,
       "recommendation": "buy_soon",
       "recommendation_de": "Ihr befindet euch im typischen Sweet-Spot – gute Preise sind jetzt wahrscheinlich.",
       "confidence": "high",
-      "days_until_departure": 69
+      "days_until_departure": 43
     },
     "routes": [
       {
         "direction": "inbound",
         "direction_label": "Rückflug",
-        "origin": "FRA",
-        "origin_label": "Phuket (HKT) → Frankfurt",
-        "route_label": "HKT→FRA",
+        "origin": "CPH",
+        "origin_label": "Phuket (HKT) → Kopenhagen",
+        "route_label": "HKT→CPH",
         "from": "HKT",
-        "to": "FRA",
+        "to": "CPH",
         "cabin": "PREMIUM_ECONOMY",
-        "departure": "2027-03-03",
-        "days_until_departure": 69,
-        "current_price_eur": 1080.0,
+        "departure": "2027-03-06",
+        "days_until_departure": 71,
+        "current_price_eur": 975.0,
         "trend": {
           "direction": "stable",
-          "weekly_change_pct": 0.48,
+          "weekly_change_pct": 0.49,
           "data_points": 165
         },
         "booking_window": {
-          "factor_now": 0.951,
-          "phase": "Sweet Spot (typisch günstigste Phase)",
+          "factor_now": 0.95,
+          "phase": "früh – Sweet Spot nähert sich",
           "optimal_days_before": "56–90"
         },
         "forecast": {
           "in_30_days": {
-            "expected": 1119.9,
-            "low": 1041.51,
-            "high": 1302.09
+            "expected": 1009.23,
+            "low": 938.59,
+            "high": 1168.99
           },
           "in_60_days": {
-            "expected": 1216.6,
-            "low": 1131.44,
-            "high": 1520.75
+            "expected": 1093.5,
+            "low": 1016.95,
+            "high": 1366.87
           },
           "at_departure_if_wait": {
-            "expected": 1265.54,
-            "low": 1176.95,
-            "high": 1581.92
+            "expected": 1147.19,
+            "low": 1066.89,
+            "high": 1433.99
           },
-          "change_30d_pct": 3.7,
-          "change_to_departure_pct": 17.2
+          "change_30d_pct": 3.5,
+          "change_to_departure_pct": 17.7
         },
-        "recommendation": "buy_soon",
-        "recommendation_de": "Ihr befindet euch im typischen Sweet-Spot – gute Preise sind jetzt wahrscheinlich.",
+        "recommendation": "monitor",
+        "recommendation_de": "Preise beobachten; täglicher Tracker zeigt, ob sich Warten lohnt.",
         "confidence": "high",
         "projection_curve": [
           {
-            "date": "2026-12-24",
-            "price_expected": 1080.0,
-            "price_low": 1004.4,
-            "price_high": 1220.4,
+            "date": "2026-12-25",
+            "price_expected": 975.0,
+            "price_low": 906.75,
+            "price_high": 1101.75,
             "type": "actual"
           },
           {
-            "date": "2026-12-31",
-            "price_expected": 1084.99,
-            "price_low": 1009.04,
-            "price_high": 1226.04,
+            "date": "2027-01-01",
+            "price_expected": 979.39,
+            "price_low": 910.83,
+            "price_high": 1106.71,
             "type": "forecast"
           },
           {
-            "date": "2027-01-07",
-            "price_expected": 1090.96,
-            "price_low": 1014.59,
-            "price_high": 1232.79,
+            "date": "2027-01-08",
+            "price_expected": 984.28,
+            "price_low": 915.38,
+            "price_high": 1112.24,
             "type": "forecast"
           },
           {
-            "date": "2027-01-14",
-            "price_expected": 1102.77,
-            "price_low": 1025.58,
-            "price_high": 1264.77,
+            "date": "2027-01-15",
+            "price_expected": 994.45,
+            "price_low": 924.84,
+            "price_high": 1137.66,
             "type": "forecast"
           },
           {
-            "date": "2027-01-21",
-            "price_expected": 1115.23,
-            "price_low": 1037.16,
-            "price_high": 1291.63,
+            "date": "2027-01-22",
+            "price_expected": 1005.49,
+            "price_low": 935.11,
+            "price_high": 1160.88,
             "type": "forecast"
           },
           {
-            "date": "2027-01-28",
-            "price_expected": 1131.58,
-            "price_low": 1052.37,
-            "price_high": 1328.42,
+            "date": "2027-01-29",
+            "price_expected": 1020.05,
+            "price_low": 948.65,
+            "price_high": 1193.02,
             "type": "forecast"
           },
           {
-            "date": "2027-02-04",
-            "price_expected": 1148.58,
-            "price_low": 1068.18,
-            "price_high": 1367.37,
+            "date": "2027-02-05",
+            "price_expected": 1035.2,
+            "price_low": 962.74,
+            "price_high": 1227.07,
             "type": "forecast"
           },
           {
-            "date": "2027-02-11",
-            "price_expected": 1170.13,
-            "price_low": 1088.22,
-            "price_high": 1418.51,
+            "date": "2027-02-12",
+            "price_expected": 1053.87,
+            "price_low": 980.1,
+            "price_high": 1270.58,
             "type": "forecast"
           },
           {
-            "date": "2027-02-18",
-            "price_expected": 1196.87,
-            "price_low": 1113.09,
-            "price_high": 1484.2,
+            "date": "2027-02-19",
+            "price_expected": 1076.63,
+            "price_low": 1001.27,
+            "price_high": 1325.54,
             "type": "forecast"
           },
           {
-            "date": "2027-02-25",
-            "price_expected": 1232.05,
-            "price_low": 1145.8,
-            "price_high": 1540.06,
+            "date": "2027-02-26",
+            "price_expected": 1107.02,
+            "price_low": 1029.53,
+            "price_high": 1383.78,
             "type": "forecast"
           },
           {
-            "date": "2027-03-04",
-            "price_expected": 1265.93,
-            "price_low": 1177.31,
-            "price_high": 1582.41,
+            "date": "2027-03-05",
+            "price_expected": 1142.1,
+            "price_low": 1062.15,
+            "price_high": 1427.62,
             "type": "forecast"
           },
           {
-            "date": "2027-03-11",
-            "price_expected": 1268.65,
-            "price_low": 1179.84,
-            "price_high": 1585.81,
+            "date": "2027-03-12",
+            "price_expected": 1149.63,
+            "price_low": 1069.15,
+            "price_high": 1437.03,
             "type": "forecast"
           },
           {
-            "date": "2027-03-18",
-            "price_expected": 1271.37,
-            "price_low": 1182.38,
-            "price_high": 1589.21,
+            "date": "2027-03-19",
+            "price_expected": 1152.47,
+            "price_low": 1071.79,
+            "price_high": 1440.58,
             "type": "forecast"
           }
         ]
       },
       {
-        "direction": "inbound",
-        "direction_label": "Rückflug",
-        "origin": "HAM",
-        "origin_label": "Phuket (HKT) → Hamburg",
-        "route_label": "HKT→HAM",
-        "from": "HKT",
-        "to": "HAM",
+        "direction": "outbound",
+        "direction_label": "Hinflug",
+        "origin": "CPH",
+        "origin_label": "Kopenhagen → Bangkok (BKK)",
+        "route_label": "CPH→BKK",
+        "from": "CPH",
+        "to": "BKK",
         "cabin": "PREMIUM_ECONOMY",
-        "departure": "2027-03-03",
-        "days_until_departure": 69,
-        "current_price_eur": 1316.0,
+        "departure": "2027-02-06",
+        "days_until_departure": 43,
+        "current_price_eur": 767.0,
         "trend": {
           "direction": "stable",
-          "weekly_change_pct": 0.34,
-          "data_points": 167
+          "weekly_change_pct": 0.77,
+          "data_points": 164
         },
         "booking_window": {
-          "factor_now": 0.951,
+          "factor_now": 0.997,
           "phase": "Sweet Spot (typisch günstigste Phase)",
           "optimal_days_before": "56–90"
         },
         "forecast": {
           "in_30_days": {
-            "expected": 1359.14,
-            "low": 1264.0,
-            "high": 1580.25
+            "expected": 831.47,
+            "low": 773.27,
+            "high": 1007.46
           },
           "in_60_days": {
-            "expected": 1471.5,
-            "low": 1368.49,
-            "high": 1839.37
+            "expected": 888.91,
+            "low": 826.69,
+            "high": 1111.14
           },
           "at_departure_if_wait": {
-            "expected": 1529.49,
-            "low": 1422.42,
-            "high": 1911.86
+            "expected": 880.77,
+            "low": 819.12,
+            "high": 1100.96
           },
-          "change_30d_pct": 3.3,
-          "change_to_departure_pct": 16.2
+          "change_30d_pct": 8.4,
+          "change_to_departure_pct": 14.8
         },
         "recommendation": "buy_soon",
         "recommendation_de": "Ihr befindet euch im typischen Sweet-Spot – gute Preise sind jetzt wahrscheinlich.",
         "confidence": "high",
         "projection_curve": [
           {
-            "date": "2026-12-24",
-            "price_expected": 1316.0,
-            "price_low": 1223.88,
-            "price_high": 1487.08,
+            "date": "2026-12-25",
+            "price_expected": 767.0,
+            "price_low": 713.31,
+            "price_high": 866.71,
             "type": "actual"
           },
           {
-            "date": "2026-12-31",
-            "price_expected": 1320.81,
-            "price_low": 1228.35,
-            "price_high": 1492.51,
+            "date": "2027-01-01",
+            "price_expected": 779.14,
+            "price_low": 724.6,
+            "price_high": 891.59,
             "type": "forecast"
           },
           {
-            "date": "2027-01-07",
-            "price_expected": 1326.8,
-            "price_low": 1233.92,
-            "price_high": 1499.28,
+            "date": "2027-01-08",
+            "price_expected": 791.72,
+            "price_low": 736.3,
+            "price_high": 917.9,
             "type": "forecast"
           },
           {
-            "date": "2027-01-14",
-            "price_expected": 1339.91,
-            "price_low": 1246.12,
-            "price_high": 1536.75,
+            "date": "2027-01-15",
+            "price_expected": 806.94,
+            "price_low": 750.46,
+            "price_high": 951.15,
             "type": "forecast"
           },
           {
-            "date": "2027-01-21",
-            "price_expected": 1353.82,
-            "price_low": 1259.05,
-            "price_high": 1567.95,
+            "date": "2027-01-22",
+            "price_expected": 825.24,
+            "price_low": 767.47,
+            "price_high": 992.82,
             "type": "forecast"
           },
           {
-            "date": "2027-01-28",
-            "price_expected": 1372.46,
-            "price_low": 1276.39,
-            "price_high": 1611.21,
+            "date": "2027-01-29",
+            "price_expected": 849.25,
+            "price_low": 789.8,
+            "price_high": 1050.3,
             "type": "forecast"
           },
           {
-            "date": "2027-02-04",
-            "price_expected": 1391.9,
-            "price_low": 1294.47,
-            "price_high": 1657.04,
+            "date": "2027-02-05",
+            "price_expected": 876.78,
+            "price_low": 815.4,
+            "price_high": 1095.97,
             "type": "forecast"
           },
           {
-            "date": "2027-02-11",
-            "price_expected": 1416.88,
-            "price_low": 1317.7,
-            "price_high": 1717.64,
+            "date": "2027-02-12",
+            "price_expected": 883.64,
+            "price_low": 821.79,
+            "price_high": 1104.56,
             "type": "forecast"
           },
           {
-            "date": "2027-02-18",
-            "price_expected": 1448.19,
-            "price_low": 1346.81,
-            "price_high": 1795.85,
+            "date": "2027-02-19",
+            "price_expected": 887.0,
+            "price_low": 824.91,
+            "price_high": 1108.74,
             "type": "forecast"
           },
           {
-            "date": "2027-02-25",
-            "price_expected": 1489.77,
-            "price_low": 1385.49,
-            "price_high": 1862.22,
+            "date": "2027-02-26",
+            "price_expected": 890.35,
+            "price_low": 828.02,
+            "price_high": 1112.93,
             "type": "forecast"
           },
           {
-            "date": "2027-03-04",
-            "price_expected": 1529.78,
-            "price_low": 1422.69,
-            "price_high": 1912.22,
+            "date": "2027-03-05",
+            "price_expected": 893.7,
+            "price_low": 831.14,
+            "price_high": 1117.12,
             "type": "forecast"
           },
           {
-            "date": "2027-03-11",
-            "price_expected": 1531.82,
-            "price_low": 1424.59,
-            "price_high": 1914.77,
+            "date": "2027-03-12",
+            "price_expected": 897.05,
+            "price_low": 834.26,
+            "price_high": 1121.31,
             "type": "forecast"
           },
           {
-            "date": "2027-03-18",
-            "price_expected": 1533.86,
-            "price_low": 1426.49,
-            "price_high": 1917.32,
+            "date": "2027-03-19",
+            "price_expected": 900.4,
+            "price_low": 837.37,
+            "price_high": 1125.5,
             "type": "forecast"
           }
         ]
       }
     ],
-    "outbound_routes": [],
+    "outbound_routes": [
+      {
+        "direction": "outbound",
+        "direction_label": "Hinflug",
+        "origin": "CPH",
+        "origin_label": "Kopenhagen → Bangkok (BKK)",
+        "route_label": "CPH→BKK",
+        "from": "CPH",
+        "to": "BKK",
+        "cabin": "PREMIUM_ECONOMY",
+        "departure": "2027-02-06",
+        "days_until_departure": 43,
+        "current_price_eur": 767.0,
+        "trend": {
+          "direction": "stable",
+          "weekly_change_pct": 0.77,
+          "data_points": 164
+        },
+        "booking_window": {
+          "factor_now": 0.997,
+          "phase": "Sweet Spot (typisch günstigste Phase)",
+          "optimal_days_before": "56–90"
+        },
+        "forecast": {
+          "in_30_days": {
+            "expected": 831.47,
+            "low": 773.27,
+            "high": 1007.46
+          },
+          "in_60_days": {
+            "expected": 888.91,
+            "low": 826.69,
+            "high": 1111.14
+          },
+          "at_departure_if_wait": {
+            "expected": 880.77,
+            "low": 819.12,
+            "high": 1100.96
+          },
+          "change_30d_pct": 8.4,
+          "change_to_departure_pct": 14.8
+        },
+        "recommendation": "buy_soon",
+        "recommendation_de": "Ihr befindet euch im typischen Sweet-Spot – gute Preise sind jetzt wahrscheinlich.",
+        "confidence": "high",
+        "projection_curve": [
+          {
+            "date": "2026-12-25",
+            "price_expected": 767.0,
+            "price_low": 713.31,
+            "price_high": 866.71,
+            "type": "actual"
+          },
+          {
+            "date": "2027-01-01",
+            "price_expected": 779.14,
+            "price_low": 724.6,
+            "price_high": 891.59,
+            "type": "forecast"
+          },
+          {
+            "date": "2027-01-08",
+            "price_expected": 791.72,
+            "price_low": 736.3,
+            "price_high": 917.9,
+            "type": "forecast"
+          },
+          {
+            "date": "2027-01-15",
+            "price_expected": 806.94,
+            "price_low": 750.46,
+            "price_high": 951.15,
+            "type": "forecast"
+          },
+          {
+            "date": "2027-01-22",
+            "price_expected": 825.24,
+            "price_low": 767.47,
+            "price_high": 992.82,
+            "type": "forecast"
+          },
+          {
+            "date": "2027-01-29",
+            "price_expected": 849.25,
+            "price_low": 789.8,
+            "price_high": 1050.3,
+            "type": "forecast"
+          },
+          {
+            "date": "2027-02-05",
+            "price_expected": 876.78,
+            "price_low": 815.4,
+            "price_high": 1095.97,
+            "type": "forecast"
+          },
+          {
+            "date": "2027-02-12",
+            "price_expected": 883.64,
+            "price_low": 821.79,
+            "price_high": 1104.56,
+            "type": "forecast"
+          },
+          {
+            "date": "2027-02-19",
+            "price_expected": 887.0,
+            "price_low": 824.91,
+            "price_high": 1108.74,
+            "type": "forecast"
+          },
+          {
+            "date": "2027-02-26",
+            "price_expected": 890.35,
+            "price_low": 828.02,
+            "price_high": 1112.93,
+            "type": "forecast"
+          },
+          {
+            "date": "2027-03-05",
+            "price_expected": 893.7,
+            "price_low": 831.14,
+            "price_high": 1117.12,
+            "type": "forecast"
+          },
+          {
+            "date": "2027-03-12",
+            "price_expected": 897.05,
+            "price_low": 834.26,
+            "price_high": 1121.31,
+            "type": "forecast"
+          },
+          {
+            "date": "2027-03-19",
+            "price_expected": 900.4,
+            "price_low": 837.37,
+            "price_high": 1125.5,
+            "type": "forecast"
+          }
+        ]
+      }
+    ],
     "inbound_routes": [
       {
         "direction": "inbound",
         "direction_label": "Rückflug",
-        "origin": "FRA",
-        "origin_label": "Phuket (HKT) → Frankfurt",
-        "route_label": "HKT→FRA",
+        "origin": "CPH",
+        "origin_label": "Phuket (HKT) → Kopenhagen",
+        "route_label": "HKT→CPH",
         "from": "HKT",
-        "to": "FRA",
+        "to": "CPH",
         "cabin": "PREMIUM_ECONOMY",
-        "departure": "2027-03-03",
-        "days_until_departure": 69,
-        "current_price_eur": 1080.0,
+        "departure": "2027-03-06",
+        "days_until_departure": 71,
+        "current_price_eur": 975.0,
         "trend": {
           "direction": "stable",
-          "weekly_change_pct": 0.48,
+          "weekly_change_pct": 0.49,
           "data_points": 165
         },
         "booking_window": {
-          "factor_now": 0.951,
-          "phase": "Sweet Spot (typisch günstigste Phase)",
+          "factor_now": 0.95,
+          "phase": "früh – Sweet Spot nähert sich",
           "optimal_days_before": "56–90"
         },
         "forecast": {
           "in_30_days": {
-            "expected": 1119.9,
-            "low": 1041.51,
-            "high": 1302.09
+            "expected": 1009.23,
+            "low": 938.59,
+            "high": 1168.99
           },
           "in_60_days": {
-            "expected": 1216.6,
-            "low": 1131.44,
-            "high": 1520.75
+            "expected": 1093.5,
+            "low": 1016.95,
+            "high": 1366.87
           },
           "at_departure_if_wait": {
-            "expected": 1265.54,
-            "low": 1176.95,
-            "high": 1581.92
+            "expected": 1147.19,
+            "low": 1066.89,
+            "high": 1433.99
           },
-          "change_30d_pct": 3.7,
-          "change_to_departure_pct": 17.2
+          "change_30d_pct": 3.5,
+          "change_to_departure_pct": 17.7
         },
-        "recommendation": "buy_soon",
-        "recommendation_de": "Ihr befindet euch im typischen Sweet-Spot – gute Preise sind jetzt wahrscheinlich.",
+        "recommendation": "monitor",
+        "recommendation_de": "Preise beobachten; täglicher Tracker zeigt, ob sich Warten lohnt.",
         "confidence": "high",
         "projection_curve": [
           {
-            "date": "2026-12-24",
-            "price_expected": 1080.0,
-            "price_low": 1004.4,
-            "price_high": 1220.4,
+            "date": "2026-12-25",
+            "price_expected": 975.0,
+            "price_low": 906.75,
+            "price_high": 1101.75,
             "type": "actual"
           },
           {
-            "date": "2026-12-31",
-            "price_expected": 1084.99,
-            "price_low": 1009.04,
-            "price_high": 1226.04,
+            "date": "2027-01-01",
+            "price_expected": 979.39,
+            "price_low": 910.83,
+            "price_high": 1106.71,
             "type": "forecast"
           },
           {
-            "date": "2027-01-07",
-            "price_expected": 1090.96,
-            "price_low": 1014.59,
-            "price_high": 1232.79,
+            "date": "2027-01-08",
+            "price_expected": 984.28,
+            "price_low": 915.38,
+            "price_high": 1112.24,
             "type": "forecast"
           },
           {
-            "date": "2027-01-14",
-            "price_expected": 1102.77,
-            "price_low": 1025.58,
-            "price_high": 1264.77,
+            "date": "2027-01-15",
+            "price_expected": 994.45,
+            "price_low": 924.84,
+            "price_high": 1137.66,
             "type": "forecast"
           },
           {
-            "date": "2027-01-21",
-            "price_expected": 1115.23,
-            "price_low": 1037.16,
-            "price_high": 1291.63,
+            "date": "2027-01-22",
+            "price_expected": 1005.49,
+            "price_low": 935.11,
+            "price_high": 1160.88,
             "type": "forecast"
           },
           {
-            "date": "2027-01-28",
-            "price_expected": 1131.58,
-            "price_low": 1052.37,
-            "price_high": 1328.42,
+            "date": "2027-01-29",
+            "price_expected": 1020.05,
+            "price_low": 948.65,
+            "price_high": 1193.02,
             "type": "forecast"
           },
           {
-            "date": "2027-02-04",
-            "price_expected": 1148.58,
-            "price_low": 1068.18,
-            "price_high": 1367.37,
+            "date": "2027-02-05",
+            "price_expected": 1035.2,
+            "price_low": 962.74,
+            "price_high": 1227.07,
             "type": "forecast"
           },
           {
-            "date": "2027-02-11",
-            "price_expected": 1170.13,
-            "price_low": 1088.22,
-            "price_high": 1418.51,
+            "date": "2027-02-12",
+            "price_expected": 1053.87,
+            "price_low": 980.1,
+            "price_high": 1270.58,
             "type": "forecast"
           },
           {
-            "date": "2027-02-18",
-            "price_expected": 1196.87,
-            "price_low": 1113.09,
-            "price_high": 1484.2,
+            "date": "2027-02-19",
+            "price_expected": 1076.63,
+            "price_low": 1001.27,
+            "price_high": 1325.54,
             "type": "forecast"
           },
           {
-            "date": "2027-02-25",
-            "price_expected": 1232.05,
-            "price_low": 1145.8,
-            "price_high": 1540.06,
+            "date": "2027-02-26",
+            "price_expected": 1107.02,
+            "price_low": 1029.53,
+            "price_high": 1383.78,
             "type": "forecast"
           },
           {
-            "date": "2027-03-04",
-            "price_expected": 1265.93,
-            "price_low": 1177.31,
-            "price_high": 1582.41,
+            "date": "2027-03-05",
+            "price_expected": 1142.1,
+            "price_low": 1062.15,
+            "price_high": 1427.62,
             "type": "forecast"
           },
           {
-            "date": "2027-03-11",
-            "price_expected": 1268.65,
-            "price_low": 1179.84,
-            "price_high": 1585.81,
+            "date": "2027-03-12",
+            "price_expected": 1149.63,
+            "price_low": 1069.15,
+            "price_high": 1437.03,
             "type": "forecast"
           },
           {
-            "date": "2027-03-18",
-            "price_expected": 1271.37,
-            "price_low": 1182.38,
-            "price_high": 1589.21,
-            "type": "forecast"
-          }
-        ]
-      },
-      {
-        "direction": "inbound",
-        "direction_label": "Rückflug",
-        "origin": "HAM",
-        "origin_label": "Phuket (HKT) → Hamburg",
-        "route_label": "HKT→HAM",
-        "from": "HKT",
-        "to": "HAM",
-        "cabin": "PREMIUM_ECONOMY",
-        "departure": "2027-03-03",
-        "days_until_departure": 69,
-        "current_price_eur": 1316.0,
-        "trend": {
-          "direction": "stable",
-          "weekly_change_pct": 0.34,
-          "data_points": 167
-        },
-        "booking_window": {
-          "factor_now": 0.951,
-          "phase": "Sweet Spot (typisch günstigste Phase)",
-          "optimal_days_before": "56–90"
-        },
-        "forecast": {
-          "in_30_days": {
-            "expected": 1359.14,
-            "low": 1264.0,
-            "high": 1580.25
-          },
-          "in_60_days": {
-            "expected": 1471.5,
-            "low": 1368.49,
-            "high": 1839.37
-          },
-          "at_departure_if_wait": {
-            "expected": 1529.49,
-            "low": 1422.42,
-            "high": 1911.86
-          },
-          "change_30d_pct": 3.3,
-          "change_to_departure_pct": 16.2
-        },
-        "recommendation": "buy_soon",
-        "recommendation_de": "Ihr befindet euch im typischen Sweet-Spot – gute Preise sind jetzt wahrscheinlich.",
-        "confidence": "high",
-        "projection_curve": [
-          {
-            "date": "2026-12-24",
-            "price_expected": 1316.0,
-            "price_low": 1223.88,
-            "price_high": 1487.08,
-            "type": "actual"
-          },
-          {
-            "date": "2026-12-31",
-            "price_expected": 1320.81,
-            "price_low": 1228.35,
-            "price_high": 1492.51,
-            "type": "forecast"
-          },
-          {
-            "date": "2027-01-07",
-            "price_expected": 1326.8,
-            "price_low": 1233.92,
-            "price_high": 1499.28,
-            "type": "forecast"
-          },
-          {
-            "date": "2027-01-14",
-            "price_expected": 1339.91,
-            "price_low": 1246.12,
-            "price_high": 1536.75,
-            "type": "forecast"
-          },
-          {
-            "date": "2027-01-21",
-            "price_expected": 1353.82,
-            "price_low": 1259.05,
-            "price_high": 1567.95,
-            "type": "forecast"
-          },
-          {
-            "date": "2027-01-28",
-            "price_expected": 1372.46,
-            "price_low": 1276.39,
-            "price_high": 1611.21,
-            "type": "forecast"
-          },
-          {
-            "date": "2027-02-04",
-            "price_expected": 1391.9,
-            "price_low": 1294.47,
-            "price_high": 1657.04,
-            "type": "forecast"
-          },
-          {
-            "date": "2027-02-11",
-            "price_expected": 1416.88,
-            "price_low": 1317.7,
-            "price_high": 1717.64,
-            "type": "forecast"
-          },
-          {
-            "date": "2027-02-18",
-            "price_expected": 1448.19,
-            "price_low": 1346.81,
-            "price_high": 1795.85,
-            "type": "forecast"
-          },
-          {
-            "date": "2027-02-25",
-            "price_expected": 1489.77,
-            "price_low": 1385.49,
-            "price_high": 1862.22,
-            "type": "forecast"
-          },
-          {
-            "date": "2027-03-04",
-            "price_expected": 1529.78,
-            "price_low": 1422.69,
-            "price_high": 1912.22,
-            "type": "forecast"
-          },
-          {
-            "date": "2027-03-11",
-            "price_expected": 1531.82,
-            "price_low": 1424.59,
-            "price_high": 1914.77,
-            "type": "forecast"
-          },
-          {
-            "date": "2027-03-18",
-            "price_expected": 1533.86,
-            "price_low": 1426.49,
-            "price_high": 1917.32,
+            "date": "2027-03-19",
+            "price_expected": 1152.47,
+            "price_low": 1071.79,
+            "price_high": 1440.58,
             "type": "forecast"
           }
         ]
